@@ -1,6 +1,11 @@
-# Getting Startted
+**Getting Startted**
+
 - Introduction
+
 - Quick Start
-# System Architecture
+
+**System Architecture**
+
 - Architecture
-# 
+
+###
