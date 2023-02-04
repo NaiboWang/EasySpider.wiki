@@ -2,7 +2,7 @@
 
 [Introduction](https://github.com/NaiboWang/EasySpider/wiki)
 
-Quick Start
+[Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start)
 
 **System Architecture**
 
