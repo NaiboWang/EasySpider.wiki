@@ -4,7 +4,7 @@ Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) o
 
 ## Run EasySpider
 
-Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasySpider/releases/download/v0.1.0/EasySpider_0.1.0_windows_amd64.7z) file, then click the "EasySpider.exe" to run EasySpider.
+Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasySpider/releases/download/v0.1.0/EasySpider_0.1.0_windows_amd64.7z) file, then click the "EasySpider.exe" to run EasySpider, which shows the main UI of EasySpider:
 
 <img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
@@ -14,7 +14,7 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 
 ### Design Task
 
-Click the "Design Task" button to design the task. Wait for at most 10 seconds, then a web browser will automatically started and the task list will be shown:
+Click the "Design Task" button at the main UI to design the task. Wait for at most 10 seconds, then a web browser will automatically started and the task list will be shown:
 
 ![image](https://user-images.githubusercontent.com/30287768/216752023-648270ba-22ce-4a88-9b06-a0f126ca8196.png)
 
@@ -29,9 +29,14 @@ Input the URL of the web page (must start with **http://** or **https://**), and
 
 ![image](https://user-images.githubusercontent.com/30287768/216752196-401dad72-b52d-49ea-a7e1-8d4abc39faf7.png)
 
-Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browswer, then you can design the task freely.
+Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browser, then you can design the task freely. 
 
 ![image](https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png)
+
+
+You need to select element(s) at the web browser by right-click your mouse, then set task operation by following the toolbox in the browswer:
+
+
 
 After finished designing the task, click the "Save Task" Button in the top of the Workflow Manager Toolkit to save the task:
 
@@ -41,7 +46,20 @@ After finished designing the task, click the "Save Task" Button in the top of th
 
 ### View Task
 
+Click the "View/Manage/Invoke Tasks" button at the main UI of EasySpider, and click "Task Information" link to view the information of the task in the task list:
+![image](https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2.png)
+![image](https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae.png)
+
 ### Invoke Task
+
+Click the "Invoke Task" Button at the task information Page to invoke the task:
+
+![image](https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png)
+
+You can change input parameters to your own needs, and click the "Directly run locally" button to run the task locally:
+
+![service_invoke](https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628.png)
+
 
 ## Change from author's server to your own server
 
