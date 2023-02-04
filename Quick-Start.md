@@ -24,6 +24,8 @@ Click the "Design Task" button at the main UI to design the task. Wait for at mo
 Remember don't close the command line window, otherwise the browser will also be closed:
 <img src="https://user-images.githubusercontent.com/30287768/216752057-7c6313a5-6543-4945-97ef-a4cb868d9e0d.png" width=50% height=50%>
 
+And also need to "Allow Access" in the firewall for Chrome, if encountered.
+
 Click "New Task" Button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png" width=20% height=20%>
