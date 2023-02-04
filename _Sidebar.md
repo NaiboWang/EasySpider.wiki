@@ -4,8 +4,15 @@
 
 [Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start)
 
+[Video Tutorials](https://github.com/NaiboWang/EasySpider/wiki/Video-Tutorials)
+
 **System Architecture**
 
-Architecture
+[High Level Design](https://github.com/NaiboWang/EasySpider/wiki/System-Architecture)
 
-###
+**Guide**
+- Operations
+- Clipboard
+
+**Examples**
+- eBay Product names and links collection
