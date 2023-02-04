@@ -34,7 +34,7 @@ Then the Web Browser will open the URL you entered, and the Workflow Manager wil
 ![image](https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png)
 
 
-You need to select element(s) at the web browser by right-click your mouse, then set task operation by following the toolbox in the browswer:
+You need to select element(s) at the web browser by **right-click** your mouse, then set task operation by following the toolbox in the browswer with left-click:
 
 
 
@@ -56,9 +56,17 @@ Click the "Invoke Task" Button at the task information Page to invoke the task:
 
 ![image](https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png)
 
-You can change input parameters to your own needs, and click the "Directly run locally" button to run the task locally:
+You can change input parameters to your own needs, and click the "Directly Run locally" button to run the task locally:
 
 ![service_invoke](https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628.png)
+
+Wait the task to be executed automatically:
+
+![demo](https://user-images.githubusercontent.com/30287768/216752810-deeab255-cda9-452c-b4c1-402c1c9202ba.png)
+
+And see the final collected results in the "Data" folder:
+![image](https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1.png)
+![image](https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png)
 
 
 ## Change from author's server to your own server
