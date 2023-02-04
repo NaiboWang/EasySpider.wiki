@@ -25,7 +25,11 @@ Click "New Task" Button to start design a new task, click "Modify Task" link in 
 
 ![image](https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png)
 
-Input the URL of the web page (must start with **http://** or **https://**) 
+Input the URL of the web page (must start with **http://** or **https://**), and click the "Design Task" button: 
+
+![image](https://user-images.githubusercontent.com/30287768/216752196-401dad72-b52d-49ea-a7e1-8d4abc39faf7.png)
+
+Then can start design the task!
 
 ### View Task
 
