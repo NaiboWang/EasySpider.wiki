@@ -29,7 +29,15 @@ Input the URL of the web page (must start with **http://** or **https://**), and
 
 ![image](https://user-images.githubusercontent.com/30287768/216752196-401dad72-b52d-49ea-a7e1-8d4abc39faf7.png)
 
-Then can start design the task!
+Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browswer, then you can design the task freely.
+
+![image](https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png)
+
+After finished designing the task, click the "Save Task" Button in the top of the Workflow Manager Toolkit to save the task:
+
+![image](https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2.png)
+
+![image](https://user-images.githubusercontent.com/30287768/216752375-0b160a70-9b9c-4d6d-bdf5-daafedbc2fde.png)
 
 ### View Task
 
