@@ -9,64 +9,61 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 <img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
 
-**[Important]** Set "Allow Access" in your windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
+**[Important]** Set "Allow Access" in your Windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
 <img src="https://user-images.githubusercontent.com/30287768/216750882-3e6437c4-e2de-44f4-8dee-26f5c59cf180.png" width=50% height=50%>
 
 ### Design Task
 
 Click the "Design Task" button at the main UI to design the task. Wait for at most 10 seconds, then a web browser will automatically started and the task list will be shown:
 
-![image](https://user-images.githubusercontent.com/30287768/216752023-648270ba-22ce-4a88-9b06-a0f126ca8196.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752023-648270ba-22ce-4a88-9b06-a0f126ca8196." width=50% height=50%>
 
 Remember don't close the command line window, otherwise the browser will also be closed:
-![image](https://user-images.githubusercontent.com/30287768/216752057-7c6313a5-6543-4945-97ef-a4cb868d9e0d.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752057-7c6313a5-6543-4945-97ef-a4cb868d9e0d." width=50% height=50%>
 
 Click "New Task" Button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
 
-![image](https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99." width=50% height=50%>
 
-Input the URL of the web page (must start with **http://** or **https://**), and click the "Design Task" button: 
+Input the URL of the web page (must start with **http://** or **https://**), and click the "Start Design" button: 
 
-![image](https://user-images.githubusercontent.com/30287768/216752196-401dad72-b52d-49ea-a7e1-8d4abc39faf7.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752196-401dad72-b52d-49ea-a7e1-8d4abc39faf7." width=50% height=50%>
 
 Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browser, then you can design the task freely. 
 
-![image](https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035." width=50% height=50%>
 
-
-You need to select element(s) at the web browser by **right-click** your mouse, then set task operation by following the toolbox in the browswer with left-click:
-
-
+You need to select element(s) at the web browser by **right-click** your mouse, then set task operation(s) by following the toolbox in the browser by left-click. Your defined operations will then be shown in the Workflow Manager, please refer to subsequent pages in this documentation see the details of every operation.
 
 After finished designing the task, click the "Save Task" Button in the top of the Workflow Manager Toolkit to save the task:
 
-![image](https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2." width=50% height=50%>
 
-![image](https://user-images.githubusercontent.com/30287768/216752375-0b160a70-9b9c-4d6d-bdf5-daafedbc2fde.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752375-0b160a70-9b9c-4d6d-bdf5-daafedbc2fde." width=50% height=50%>
 
 ### View Task
 
 Click the "View/Manage/Invoke Tasks" button at the main UI of EasySpider, and click "Task Information" link to view the information of the task in the task list:
-![image](https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2.png)
-![image](https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2." width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae." width=50% height=50%>
 
 ### Invoke Task
 
 Click the "Invoke Task" Button at the task information Page to invoke the task:
 
-![image](https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8." width=50% height=50%>
 
 You can change input parameters to your own needs, and click the "Directly Run locally" button to run the task locally:
 
-![service_invoke](https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628.png)
+![service_invoke](https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628." width=50% height=50%>
 
 Wait the task to be executed automatically:
 
-![demo](https://user-images.githubusercontent.com/30287768/216752810-deeab255-cda9-452c-b4c1-402c1c9202ba.png)
+![demo](https://user-images.githubusercontent.com/30287768/216752810-deeab255-cda9-452c-b4c1-402c1c9202ba." width=50% height=50%>
 
 And see the final collected results in the "Data" folder:
-![image](https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1.png)
-![image](https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png)
+<img src="https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1." width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47." width=50% height=50%>
 
 
 ## Change from author's server to your own server
