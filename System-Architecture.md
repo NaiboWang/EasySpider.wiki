@@ -1,6 +1,6 @@
 The high level design of the system is:
 
-<img src="https://user-images.githubusercontent.com/30287768/216753646-d65c58b1-ee7d-463d-a421-470c6f12e0d8.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216753646-d65c58b1-ee7d-463d-a421-470c6f12e0d8.png" width=75% height=75%>
 
 For details, the folder structure of the whole project is:
 
