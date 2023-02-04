@@ -24,7 +24,7 @@ Remember don't close the command line window, otherwise the browser will also be
 
 Click "New Task" Button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
 
-<img src="https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png" width=20% height=20%>
 
 Input the URL of the web page (must start with **http://** or **https://**), and click the "Start Design" button: 
 
@@ -32,31 +32,31 @@ Input the URL of the web page (must start with **http://** or **https://**), and
 
 Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browser, then you can design the task freely. 
 
-<img src="https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png" width=100% height=100%>
 
 You need to select element(s) at the web browser by **right-click** your mouse, then set task operation(s) by following the toolbox in the browser by left-click. Your defined operations will then be shown in the Workflow Manager, please refer to subsequent pages in this documentation see the details of every operation.
 
 After finished designing the task, click the "Save Task" Button in the top of the Workflow Manager Toolkit to save the task:
 
-<img src="https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2.png" width=40% height=40%>
 
 <img src="https://user-images.githubusercontent.com/30287768/216752375-0b160a70-9b9c-4d6d-bdf5-daafedbc2fde.png" width=50% height=50%>
 
 ### View Task
 
 Click the "View/Manage/Invoke Tasks" button at the main UI of EasySpider, and click "Task Information" link to view the information of the task in the task list:
-<img src="https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2.png" width=50% height=50%>
-<img src="https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2.png" width=80% height=80%>
+<img src="https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae.png" width=80% height=80%>
 
 ### Invoke Task
 
 Click the "Invoke Task" Button at the task information Page to invoke the task:
 
-<img src="https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png" width=20% height=20%>
 
 You can change input parameters to your own needs, and click the "Directly Run locally" button to run the task locally:
 
-<img src="https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752707-47e6eac1-0494-489e-944a-9c9457dab628.png" width=80% height=80%>
 
 Wait the task to be executed automatically:
 
@@ -64,7 +64,7 @@ Wait the task to be executed automatically:
 
 And see the final collected results in the "Data" folder:
 <img src="https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1.png" width=50% height=50%>
-<img src="https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png" width=20% height=20%>
 
 
 ## Change from author's server to your own server
