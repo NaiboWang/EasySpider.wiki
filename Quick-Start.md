@@ -6,7 +6,7 @@ Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) o
 
 Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasySpider/releases/download/v0.1.0/EasySpider_0.1.0_windows_amd64.7z) file, then click the "EasySpider.exe" to run EasySpider.
 
-<img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=30% height=30%>
+<img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
 
 **[Important]** Set "Allow Access" in your windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
