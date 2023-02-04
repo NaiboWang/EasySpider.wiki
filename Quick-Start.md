@@ -10,6 +10,7 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
 
 **[Important]** Set "Allow Access" in your Windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
+
 <img src="https://user-images.githubusercontent.com/30287768/216750882-3e6437c4-e2de-44f4-8dee-26f5c59cf180.png" width=50% height=50%>
 
 ### Design Task
