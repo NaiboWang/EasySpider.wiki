@@ -1,11 +1,11 @@
 **Getting Startted**
 
-- [Introduction](https://github.com/NaiboWang/EasySpider/wiki)
+[Introduction](https://github.com/NaiboWang/EasySpider/wiki)
 
-- Quick Start
+Quick Start
 
 **System Architecture**
 
-- Architecture
+Architecture
 
 ###
