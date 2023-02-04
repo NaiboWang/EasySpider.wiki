@@ -1,6 +1,6 @@
 **Getting Startted**
 
-- Introduction
+- [Introduction](https://github.com/NaiboWang/EasySpider/wiki)
 
 - Quick Start
 
