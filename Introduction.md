@@ -14,3 +14,23 @@ programmers. Only a little basic knowledge, such as XPath, is needed to modify t
 - **Cross-platform:** it supports Windows, Linux, and MacOS.
 - **Open-Source & Trustworthy:** the source code is publicly available, making it a transparent and white-box software, with no privacy leakage risk.
 - **Free:** all features listed in this documentation are free of charge.
+
+## UI of EasySpider
+
+- UI of Crawler Task design
+
+![image](https://user-images.githubusercontent.com/30287768/216749552-fcbe522a-498d-4a20-91ca-049ad6e17713.png)
+
+- UI of Task Information
+
+![service_information](https://user-images.githubusercontent.com/30287768/216749837-85deec3c-6607-44e0-b496-fc9177fe27bf.png)
+
+- UI of Task Invocation
+
+![service_invoke](https://user-images.githubusercontent.com/30287768/216749842-c7e30064-20b2-4b26-a5db-8c5d749986c3.png)
+
+- Example Collected Results
+
+![results](https://user-images.githubusercontent.com/30287768/216749861-e1b3658c-9ddd-474e-8615-66cedb47f2e9.png)
+
+
