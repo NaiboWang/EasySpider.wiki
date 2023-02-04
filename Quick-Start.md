@@ -62,7 +62,7 @@ Wait the task to be executed automatically:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752810-deeab255-cda9-452c-b4c1-402c1c9202ba.png" width=50% height=50%>
 
-And see the final collected results in the "Data" folder:
+And see the final collected results in the "Data" folder, which is a ".csv" file:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1.png" width=50% height=50%>
 <img src="https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png" width=10% height=10%>
