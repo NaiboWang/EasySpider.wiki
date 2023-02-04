@@ -12,10 +12,20 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 **[Important]** Set "Allow Access" in your windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
 <img src="https://user-images.githubusercontent.com/30287768/216750882-3e6437c4-e2de-44f4-8dee-26f5c59cf180.png" width=50% height=50%>
 
-
 ### Design Task
 
-To design the task, click ""
+Click the "Design Task" button to design the task. Wait for at most 10 seconds, then a web browser will automatically started and the task list will be shown:
+
+![image](https://user-images.githubusercontent.com/30287768/216752023-648270ba-22ce-4a88-9b06-a0f126ca8196.png)
+
+Remember don't close the command line window, otherwise the browser will also be closed:
+![image](https://user-images.githubusercontent.com/30287768/216752057-7c6313a5-6543-4945-97ef-a4cb868d9e0d.png)
+
+Click "New Task" Button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
+
+![image](https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png)
+
+Input the URL of the web page (must start with **http://** or **https://**) 
 
 ### View Task
 
