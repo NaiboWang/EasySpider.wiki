@@ -9,6 +9,8 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 <img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
 
+**[Notice]** The software is totally not trojan/virus! If mistaken by antivirus software such as windows defender as a virus, please recover it, or open "EasySpider.bat" to run EasySpider instead.
+
 **[Important]** Set "Allow Access" in your Windows Defender Firewall, otherwise EasySpider will not able to access the Internet!
 
 <img src="https://user-images.githubusercontent.com/30287768/216750882-3e6437c4-e2de-44f4-8dee-26f5c59cf180.png" width=50% height=50%>
