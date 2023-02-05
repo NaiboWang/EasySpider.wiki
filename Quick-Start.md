@@ -19,7 +19,7 @@ Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd
 
 <!-- Firewall set guide -->
 
-**[Note]** EasySpider requires port 8084 for comminucation, which is very rarely to be occupied by other programs; in case it is in use by other program, try to find and close them before open EasySpider by the way [posted here](https://stackoverflow.com/questions/39632667/how-do-i-kill-the-process-currently-using-a-port-on-localhost-in-windows).
+**[Notice]** EasySpider requires port 8084 for comminucation, which is very rarely to be occupied by other programs; in case it is in use by other program, try to find and close them before open EasySpider by the way [posted here](https://stackoverflow.com/questions/39632667/how-do-i-kill-the-process-currently-using-a-port-on-localhost-in-windows).
 
 ### Design Task
 
