@@ -42,6 +42,8 @@ Input the URL of the web page (must start with **http://** or **https://**), and
 
 Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browser, then you can design the task freely. 
 
+[Notice] The first operation in the Workflow Manager should be "Open Page", if not because of the network delay, please close the Workflow Manager and click "Start Design" Button again.
+
 <img src="https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png" width=100% height=100%>
 
 You need to select element(s) at the web browser by **right-click** your mouse, then set task operation(s) by following the toolbox in the browser by left-click. Your defined operations will then be shown in the Workflow Manager, please refer to subsequent pages in this documentation see the details of every operation.
