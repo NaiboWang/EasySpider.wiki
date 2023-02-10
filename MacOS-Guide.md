@@ -1,5 +1,7 @@
 For MacOS, (now support on Intel Chips, please wait for support on arm chips such as M1), after you unzip the .zip file, double click "EasySpider.app" to open it.
 
+## Design Task
+
 Because of the MacOS security policy, the system will not allow to run EasySpider at the first time you open it and hint you to move to trash, here you need to click "Cancel":
 
 ![image](https://user-images.githubusercontent.com/30287768/217315348-e7d75dfc-3ecc-4546-8bf2-daeb29184f0e.png)
@@ -21,9 +23,17 @@ And you can design the task just like in other OS. Just to remember to bring Chr
 
 ![image](https://user-images.githubusercontent.com/30287768/217315934-908311d5-953b-4571-9b98-dac1cced30a9.png)
 
+## Execute Tasks
+
+For MacOS, you need to artificially run the "easyspider_executestage.app" to execute tasks with "Terminal" app in MacOS.
+
+Again, you need to set "Allow Anyway" in System Preference -> Security and Privacy, rerun "easyspider_executestage.app" and click "Open Anyway" to run the tasks:
 
 ![image](https://user-images.githubusercontent.com/30287768/217316275-1cff6d67-07cf-4f42-9180-70d264a131c7.png)
 ![image](https://user-images.githubusercontent.com/30287768/217316368-e738f026-4b29-4d2d-adb8-9962254f29ca.png)
 ![image](https://user-images.githubusercontent.com/30287768/217316436-7ba5c996-6968-4da2-b226-2652bdab32df.png)
+
+The first time you execute a task in your machine, you need to grant access to file folder for our software:
+
 ![image](https://user-images.githubusercontent.com/30287768/217316682-e1b92b0a-c5c5-4520-a30f-ba8ba6955aa1.png)
 
