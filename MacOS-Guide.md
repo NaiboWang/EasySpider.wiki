@@ -19,7 +19,7 @@ And click "Open Anyway":
 
 ![image](https://user-images.githubusercontent.com/30287768/217315629-46ad2015-043b-4d58-9bf7-cea23418ada1.png)
 
-Then open "EasySpider.app" again, click "Open":
+Then double click "EasySpider.app" again, click "Open":
 
 ![image](https://user-images.githubusercontent.com/30287768/217315707-5cd5d73d-60a1-4ca1-b5d2-5b8e71958e0b.png)
 
