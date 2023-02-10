@@ -1,3 +1,5 @@
+Before you read this guide, please read [Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start) page first to know how to design and execute tasks on Windows to know the UI of our software.
+
 For MacOS, (now support on Intel Chips, please wait for support on arm chips such as M1), after you unzip the .zip file, double click "EasySpider.app" to open it.
 
 ## Design Task
