@@ -4,7 +4,11 @@ Refer to the [Releases Page](https://github.com/NaiboWang/EasySpider/releases) o
 
 ## Run EasySpider
 
-Take Windows 10 x64 version for example, unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasySpider/releases/download/v0.1.0/EasySpider_0.1.0_windows_amd64.7z) file, then click the "EasySpider.exe" to run EasySpider, which shows the main UI of EasySpider:
+Here, we take the version on Windows 10 x64 version for example, for other operating systems, please click the corresponding page at the sider bar after you reading this guide:
+
+![image](https://user-images.githubusercontent.com/30287768/218071072-5e460265-28e9-42dc-979e-eb799ab3af48.png)
+
+Unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasySpider/releases/download/v0.1.0/EasySpider_0.1.0_windows_amd64.7z) file, then click the "EasySpider.exe" to run EasySpider, which shows the main UI of EasySpider:
 
 <img src="https://user-images.githubusercontent.com/30287768/216750790-79a8d9d9-a1fe-40bd-8fd0-76a7b9251e7b.png" width=20% height=20%>
 <img src="https://user-images.githubusercontent.com/30287768/216750944-6377fdd0-2e42-4a56-af8b-3da088cd2b71.png" width=50% height=50%>
