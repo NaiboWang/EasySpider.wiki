@@ -1,4 +1,4 @@
-For MacOS, (now support on Intel Chips), after you unzip the .zip file, double click "EasySpider.app" to open it.
+For MacOS, (now support on Intel Chips, please wait for support on arm chips such as M1), after you unzip the .zip file, double click "EasySpider.app" to open it.
 
 Because of the MacOS security policy, the system will not allow to run EasySpider at the first time you open it and hint you to move to trash, here you need to click "Cancel":
 
@@ -14,8 +14,14 @@ And click "Open Anyway":
 ![image](https://user-images.githubusercontent.com/30287768/217315629-46ad2015-043b-4d58-9bf7-cea23418ada1.png)
 
 Then open "EasySpider.app" again, click "Open":
+
 ![image](https://user-images.githubusercontent.com/30287768/217315707-5cd5d73d-60a1-4ca1-b5d2-5b8e71958e0b.png)
+
+And you can design the task just like in other OS. Just to remember to bring Chrome to the front to select and design task:
+
 ![image](https://user-images.githubusercontent.com/30287768/217315934-908311d5-953b-4571-9b98-dac1cced30a9.png)
+
+
 ![image](https://user-images.githubusercontent.com/30287768/217316275-1cff6d67-07cf-4f42-9180-70d264a131c7.png)
 ![image](https://user-images.githubusercontent.com/30287768/217316368-e738f026-4b29-4d2d-adb8-9962254f29ca.png)
 ![image](https://user-images.githubusercontent.com/30287768/217316436-7ba5c996-6968-4da2-b226-2652bdab32df.png)
