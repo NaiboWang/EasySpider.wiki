@@ -8,9 +8,9 @@
 
 Other Platforms
 
-[Ubuntu](https://github.com/NaiboWang/EasySpider/wiki/Linux-Guide)
+- [Ubuntu](https://github.com/NaiboWang/EasySpider/wiki/Linux-Guide)
 
-[MacOS](https://github.com/NaiboWang/EasySpider/wiki/MacOS-Guide)
+- [MacOS](https://github.com/NaiboWang/EasySpider/wiki/MacOS-Guide)
 
 **System Architecture**
 
