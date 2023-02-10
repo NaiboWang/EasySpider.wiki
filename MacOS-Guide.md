@@ -27,7 +27,7 @@ And now you can design the task just like in other OS:
 
 ![image](https://user-images.githubusercontent.com/30287768/218068552-8638c2c3-0098-474a-8142-559902d8307c.png)
 
-Just to remember to bring Chrome to the front to select and design task:
+Just to remember to bring Chrome to the front to select elements on the web page and design the task flow:
 
 ![image](https://user-images.githubusercontent.com/30287768/217315934-908311d5-953b-4571-9b98-dac1cced30a9.png)
 
