@@ -16,11 +16,3 @@ Other Platforms
 
 [High Level Design](https://github.com/NaiboWang/EasySpider/wiki/System-Architecture)
 
-**Guide**
-- Operations
-- Clipboard
-- Crawl Data when login is needed
-- Deal with Anti-Spider and verification code
-
-**Examples**
-- eBay Product names and links collection
