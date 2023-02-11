@@ -58,11 +58,22 @@ After finished designing the task, click the "Save Task" Button in the top of th
 
 <img src="https://user-images.githubusercontent.com/30287768/216752375-0b160a70-9b9c-4d6d-bdf5-daafedbc2fde.png" width=50% height=50%>
 
-### View Task
+### View Task Information
 
 Click the "View/Manage/Invoke Tasks" button at the main UI of EasySpider, and click "Task Information" link to view the information of the task in the task list:
 <img src="https://user-images.githubusercontent.com/30287768/216752585-75dc47ba-6695-4843-90df-5f1620236fc2.png" width=80% height=80%>
 <img src="https://user-images.githubusercontent.com/30287768/216752611-a66c751d-645f-4f2f-afaa-787a3ac494ae.png" width=80% height=80%>
+
+### View and Modify Task Workflow
+
+Click "Modify Task" Button to view and modify the task workflow, here you can only change properties of the workflow, use the clipboard to cut, copy, delete the operations:
+
+![image](https://user-images.githubusercontent.com/30287768/218231018-9ce36394-5212-4649-ba1c-bb4c1f1abab9.png)
+
+If you want to add more operations based on the web page, please use "Modify Task" link in the task list by clicking the "Design Task" Button in the main UI:
+
+![image](https://user-images.githubusercontent.com/30287768/218231184-1354416c-9564-4297-a36f-66dfc9a9ba5d.png)
+
 
 ### Invoke Task
 
