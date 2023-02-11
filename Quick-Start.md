@@ -66,7 +66,7 @@ Click the "View/Manage/Invoke Tasks" button at the main UI of EasySpider, and cl
 
 ### View and Modify Task Workflow
 
-Click "Modify Task" Button to view and modify the task workflow, here you can only change properties of the workflow, use the clipboard to cut, copy, delete the operations:
+Click "Modify Task" button in the task information page to view and modify the task workflow, here you can change properties of the workflow, use the clipboard to cut, copy, delete the operations, but cannot add operations based on the web page.
 
 ![image](https://user-images.githubusercontent.com/30287768/218231018-9ce36394-5212-4649-ba1c-bb4c1f1abab9.png)
 
