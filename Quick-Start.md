@@ -36,7 +36,7 @@ Remember don't close the command line window, otherwise the browser will also be
 
 And also need to "Allow Access" in the firewall for Chrome, if encountered.
 
-Click "New Task" Button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
+Click "New Task" button to start design a new task, click "Modify Task" link in the task list to modify existing tasks:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752092-0096af18-e269-4b12-aedf-e27521d82e99.png" width=20% height=20%>
 
@@ -46,13 +46,13 @@ Input the URL of the web page (must start with **http://** or **https://**), and
 
 Then the Web Browser will open the URL you entered, and the Workflow Manager will be shown above the browser, then you can design the task freely. 
 
-[Notice] The first operation in the Workflow Manager should be "Open Page", if not because of the network delay, please close the Workflow Manager and click "Start Design" Button again.
+[Notice] The first operation in the Workflow Manager should be "Open Page", if not because of the network delay, please close the Workflow Manager and click "Start Design" button again.
 
 <img src="https://user-images.githubusercontent.com/30287768/216752292-ec82ff7f-9ad2-4850-9db4-5465e0a20035.png" width=100% height=100%>
 
 You need to select element(s) at the web browser by **right-click** your mouse, then set task operation(s) by following the toolbox in the browser by left-click. Your defined operations will then be shown in the Workflow Manager, please refer to subsequent pages in this documentation see the details of every operation.
 
-After finished designing the task, click the "Save Task" Button in the top of the Workflow Manager Toolkit to save the task:
+After finished designing the task, click the "Save Task" button in the top of the Workflow Manager Toolkit to save the task:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752354-4b0efb4e-9c44-42d4-82a8-f64e1f2813d2.png" width=40% height=40%>
 
@@ -70,7 +70,7 @@ Click "Modify Task" button in the task information page to view and modify the t
 
 ![image](https://user-images.githubusercontent.com/30287768/218231018-9ce36394-5212-4649-ba1c-bb4c1f1abab9.png)
 
-If you want to add more operations based on the web page, please use "Modify Task" link in the task list by clicking the "Design Task" Button in the main UI:
+If you want to add more operations based on the web page, please use "Modify Task" link in the task list by clicking the "Design Task" button in the main UI:
 
 ![image](https://user-images.githubusercontent.com/30287768/218231226-5bf40b80-0e59-4450-ae50-f48534cee96e.png)
 
@@ -79,7 +79,7 @@ If you want to add more operations based on the web page, please use "Modify Tas
 
 ### Invoke Task
 
-Click the "Invoke Task" Button at the task information Page to invoke the task:
+Click the "Invoke Task" button at the task information Page to invoke the task:
 
 <img src="https://user-images.githubusercontent.com/30287768/216752634-5d308102-ddee-4d9f-9690-1b3d6f30f7e8.png" width=20% height=20%>
 
