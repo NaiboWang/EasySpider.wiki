@@ -72,6 +72,8 @@ Click "Modify Task" Button to view and modify the task workflow, here you can on
 
 If you want to add more operations based on the web page, please use "Modify Task" link in the task list by clicking the "Design Task" Button in the main UI:
 
+![image](https://user-images.githubusercontent.com/30287768/218231226-5bf40b80-0e59-4450-ae50-f48534cee96e.png)
+
 ![image](https://user-images.githubusercontent.com/30287768/218231184-1354416c-9564-4297-a36f-66dfc9a9ba5d.png)
 
 
