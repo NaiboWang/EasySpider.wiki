@@ -34,4 +34,4 @@ Other Platforms
 
 - [Auto Similar Element(s) Match](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#auto-similar-elements-match)
 
- - [Artifically adjust similar elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#artifically-adjust-similar-elements)
+ - [Artificially adjust similar elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#artifically-adjust-similar-elements)
