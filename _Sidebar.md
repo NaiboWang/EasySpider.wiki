@@ -18,6 +18,8 @@
 
 ## **Operation Guide**
 
+### [Open Page](https://github.com/NaiboWang/EasySpider/wiki/Open-Page)
+
 ### Element Selection
 
 - [Waiting Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
