@@ -1,10 +1,12 @@
 "Open Page" is the first operation of a workflow, which means to open a web page. 
 
-![image](https://user-images.githubusercontent.com/30287768/218514560-cba1eff8-f900-4f73-91a2-1dd0589ee531.png)
+## Define Operation (at the Task Design stage)
 
 This operation will be automatically added to the workflow when we click the "Start Design" button when designing a task.
 
-## Operation Properties
+![image](https://user-images.githubusercontent.com/30287768/218514560-cba1eff8-f900-4f73-91a2-1dd0589ee531.png)
+
+### Operation Properties
 
 This section shows the available properties of "Open Page" operation in the Workflow Manager.
 
@@ -22,3 +24,4 @@ This section shows the available properties of "Open Page" operation in the Work
 
 **Seconds after executed**: how long should EasySpider wait after automatically opens a web page.
 
+## Execute Operation (at the Task Invocation stage)
