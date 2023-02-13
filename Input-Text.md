@@ -32,7 +32,14 @@ This section shows the available properties of "Input Text" operation in the Wor
 
 - Seconds **after executed**: how long should EasySpider wait after automatically input text into the textbox.
 
-## Execute Operation (at the Task Execution stage)
+## Execute Operation (at the Task Invocation stage)
 
-Every "Input Text" operation will be mapped as an input parameter of the task, which can be modified when executing the task.
+Every "Input Text" operation will be mapped as an input parameter of the task, which can be modified when invoking the task.
 
+![image](https://user-images.githubusercontent.com/30287768/218508487-9fb3dd8d-4088-4e53-aef1-a83b9bec8137.png)
+
+User can modify the value freely when invoking the task:
+
+![image](https://user-images.githubusercontent.com/30287768/218508779-fa9b73db-9d51-49c7-b266-818625bb958e.png)
+
+Then EasySpider will enter "Computer" to the textbox when executing the task.
