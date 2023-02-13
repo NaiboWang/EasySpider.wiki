@@ -19,3 +19,19 @@ Other Platforms
 **Operation Guide**
 
 [Element Selection](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
+
+- [Waiting Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#waiting-element)
+
+- [Select Element(s)](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-elements)
+
+- [Operation Toolbox](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#operation-toolbox)
+
+- [Revoke Selection](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#revoke-selection)
+
+- [Deselect Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#deselect-element)
+
+- [Expand Path](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#expand-path)
+
+- [Auto Similar Element(s) Match](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#auto-similar-elements-match)
+
+ - [Artifically adjust similar elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#artifically-adjust-similar-elements)
