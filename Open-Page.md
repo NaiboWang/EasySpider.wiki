@@ -25,3 +25,22 @@ This section shows the available properties of "Open Page" operation in the Work
 **Seconds after executed**: how long should EasySpider wait after automatically opens a web page.
 
 ## Execute Operation (at the Task Invocation stage)
+
+Every "Open Page" operation will be mapped as an input parameter of the task, which can be modified when invoking the task.
+
+![image](https://user-images.githubusercontent.com/30287768/218515469-b60f4e99-859d-4a90-9eba-146f8649b777.png)
+
+User can modify the value freely when invoking the task:
+
+![image](https://user-images.githubusercontent.com/30287768/218515660-1b68b923-64e8-41d6-b13c-db5a59e2b4ba.png)
+
+Then EasySpider will:
+
+1. Open URL: https://www.google.com/search?q=1, then executing all subsequent operations in the task workflow, until the whole workflow is finished.
+
+2. Open URL: https://www.google.com/search?q=2, then executing all subsequent operations in the task workflow, until the whole workflow is finished.
+
+3. Open URL: https://www.google.com/search?q=3, then executing all subsequent operations in the task workflow, until the whole workflow is finished.
+
+I.e., for *n* links, EasySpider will execute the whole task workflow *n* times with *n* different urls.
+
