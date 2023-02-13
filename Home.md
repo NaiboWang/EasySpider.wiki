@@ -11,7 +11,7 @@ programmers. Only a little basic knowledge, such as XPath, is needed to modify t
 
 - **Configurable:** it supports easy design of complicated crawling tasks with unlimited loops, if-conditions, and fields.
 
-- **Cross-platform:** it supports Windows, Linux, and MacOS.
+- **Cross-platform:** supports on Windows, Linux, and MacOS.
 - **Open-Source & Trustworthy:** the source code is publicly available, making it a transparent and white-box software, with no privacy leakage risk.
 - **Free:** all features listed in this documentation are free of charge.
 
