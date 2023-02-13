@@ -87,11 +87,30 @@ Another case is sometimes EasySpider may detect less similar elements than we ex
 
 ![image](https://user-images.githubusercontent.com/30287768/218425641-ef1df252-dcb4-4f85-87b8-87467bcef9e1.png)
 
-We can see only the products under "Score these trending kicks" sections are detected, but we want not only these products, but also products under "Feel-good fashion at the Brand Outlet" section. To select them, similarly, we just need to artificially select one product at the "Feel-good fashion at the Brand Outlet" section, then all similar products will be detected:
+We can see only the products under "Score these trending kicks" sections are detected, but we want not only these products, but also products under "Feel-good fashion at the Brand Outlet" section. To select them, similarly, we just need to **artificially select one product** at the "Feel-good fashion at the Brand Outlet" section, then all similar products will be detected:
 
 ![image](https://user-images.githubusercontent.com/30287768/218426131-e7773ef2-7cf0-4fb6-8523-bb5d6b750b77.png)
 
 Then, click "Select All" option in the toolbox to select all elements.
+
+## Select Child Elements
+
+An element on a web page may contain many child elements which are useful, such as the following block contains the title, price, discount, number of watchers, warranty, etc. of a product:
+
+![image](https://user-images.githubusercontent.com/30287768/218428108-ff739422-fbff-40f9-a765-b666e0fd815c.png)
+
+
+Artificially select them one by one is cumbersome, especially when we want to select many elements under a list. Therefore, EasySpider provides the "Select child elements" option for us to select all child elements by one-click. The steps are:
+
+1. Select one element by right-click or F7.
+
+2. Click "Select child elements" option on the toolbox.
+
+Then all child elements are selected by EasySpider:
+
+![image](https://user-images.githubusercontent.com/30287768/218429196-8a279fca-99a2-42f4-99ee-b8ee9173e2be.png)
+
+To remove useless child element(s), please configure at the **Workflow Manager**.
 
 
 
