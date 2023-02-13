@@ -83,4 +83,15 @@ Under this condition, EasySpider will hint us one type of similar elements, if t
 
 ![image](https://user-images.githubusercontent.com/30287768/218424862-cd9bc33f-ece0-49eb-85d3-27e53c5ce511.png)
 
+Another case is sometimes EasySpider may detect less similar elements than we expect:
+
+![image](https://user-images.githubusercontent.com/30287768/218425641-ef1df252-dcb4-4f85-87b8-87467bcef9e1.png)
+
+We can see only the products under "Score these trending kicks" sections are detected, but we want not only these products, but also products under "Feel-good fashion at the Brand Outlet" section. To select them, similarly, we just need to artificially select one product at the "Feel-good fashion at the Brand Outlet" section, then all similar products will be detected:
+
+![image](https://user-images.githubusercontent.com/30287768/218426131-e7773ef2-7cf0-4fb6-8523-bb5d6b750b77.png)
+
+Then, click "Select All" option in the toolbox to select all elements.
+
+
 
