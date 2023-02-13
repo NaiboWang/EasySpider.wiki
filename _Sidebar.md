@@ -37,3 +37,5 @@ Element Selection
 - [Artificially Adjust Similar Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#artificially-adjust-similar-elements)
 
 - [Select Child Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-child-elements)
+
+[Input Text](https://github.com/NaiboWang/EasySpider/wiki/Input-Text)
