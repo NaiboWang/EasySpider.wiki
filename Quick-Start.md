@@ -107,9 +107,9 @@ In the near future, the software will support _Local Mode, which means all task 
 
 ## XPath
 
-Sometimes you may want to change the configurations of the generated operations, to modify task flow, you need to have basic knowledge of (XPath)[https://www.w3schools.com/xml/xpath_intro.asp] (which only takes <30 min to study) to know how to write and modify the XPath syntax and structure of (HTML DOM)[https://www.w3schools.com/js/js_htmldom.asp].
+Sometimes you may want to change the configurations of the generated operations, to modify task flow, you need to have basic knowledge of [XPath](https://www.w3schools.com/xml/xpath_intro.asp) (which is very easy to understand and study) to know how to write and modify the XPath syntax and structure of (HTML DOM)[https://www.w3schools.com/js/js_htmldom.asp].
 
-It is very easy to get XPath of elements on the web page, just press F12 or Ctrl+Alt+I on the keyboard to open the dev tools of chrome/edge/firefox, and click the "Inspect" button on the top left corner to locate elements you want by mouse-click:
+It is very easy to get XPath of elements on the web page, just press F12 or Ctrl+Alt+I on the keyboard to open the dev tools of Chrome/Edge/Firefox, and click the "Inspect" button on the top left corner to locate elements you want by mouse-click:
 
 ![image](https://user-images.githubusercontent.com/30287768/218406445-84ca4ff3-954c-4f9c-a6ff-b8e1a0e6e16a.png)
 
@@ -119,7 +119,7 @@ Then you can right-click to get the XPath of the element:
 
 ### The XPath Helper Extension
 
-We suggest you to install the (XPath Helper)[https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl] extension to test your XPath expression to validate your workflow:
+We suggest you install the [XPath Helper](https://chrome.google.com/webstore/detail/xpath-helper/hgimnogjllphhhkhlmebbmlgjoejdpjl) extension to test your XPath expression to validate your workflow:
 
 ![image](https://user-images.githubusercontent.com/30287768/218407363-0221bac3-196c-49de-98f6-d222efda4be9.png)
 
