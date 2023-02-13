@@ -16,3 +16,6 @@ Other Platforms
 
 [High Level Design](https://github.com/NaiboWang/EasySpider/wiki/System-Architecture)
 
+**Operation Guide**
+
+[Element Selection](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
