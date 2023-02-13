@@ -42,5 +42,5 @@ Then EasySpider will:
 
 3. Open URL: https://www.google.com/search?q=3, then executing all subsequent operations in the task workflow, until the whole workflow is finished.
 
-I.e., for *n* links, EasySpider will execute the whole task workflow *n* times with *n* different urls.
+I.e., for *n* links, EasySpider will execute the whole task workflow *n* times with *n* different URLs.
 
