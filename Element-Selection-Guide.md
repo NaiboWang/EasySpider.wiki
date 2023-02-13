@@ -31,6 +31,10 @@ If you want to cancel the current selection, click the **Deselect** button on th
 
 Sometimes you may want to select an element, but what is actually selected is its child element. E.g., the real XPath of the element you want to select is: */html/body/div/a*, but the XPath of actually selected element is: */html/body/div/a/span*, and you cannot actually select the "a" tag because it don't actually have a width or height. Here, you need to click the **Expand Path** button on the toolbox to expand the XPath of current selected element to its parent element:
 
-![image](https://user-images.githubusercontent.com/30287768/218413661-9550029c-26a6-4e40-8d48-84a5f9e6a74e.png)
+![image](https://user-images.githubusercontent.com/30287768/218413851-e3ac0efe-c938-4f84-bbfe-2057e295a775.png)
+
+And the selection area will also be marked:
+
+![image](https://user-images.githubusercontent.com/30287768/218414186-cfcd6902-aa87-4efd-91ed-4aa164f7516d.png)
 
    
