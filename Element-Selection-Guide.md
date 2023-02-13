@@ -9,11 +9,15 @@ The *Waiting Element* refers to the element prepared to be selected. Just move t
 ![image](https://user-images.githubusercontent.com/30287768/218410891-bc5335b4-a727-4be1-967d-fe84815922a7.png)
 
 
-## Select Element
+## Select Element(s)
 
 When you want to select one element, just **right-click** your mouse or press **F7** on the keyboard to select the element, which will be marked with bright-blue background:
 
 ![image](https://user-images.githubusercontent.com/30287768/218411479-b08a79f6-4f60-49f4-bf62-aa93755d41b2.png)
+
+Then you can select the 2nd/3rd/.../n-th elements again by keep **right-click** your mouse or press **F7** on the keyboard:
+
+![image](https://user-images.githubusercontent.com/30287768/218414976-cfdea446-53c6-42f3-9b42-d4fb0914afb2.png)
 
 ## Operation Toolbox
 
@@ -21,11 +25,29 @@ After the element is selected, you will see many options on the **Operation Tool
 
 ![image](https://user-images.githubusercontent.com/30287768/218411814-975f1348-9fad-492a-920d-974f72a1c7b6.png)
 
+## Revoke Selection
+
+If you select more than 2 elements, but you don't want the latest selected element, you can click the **Revoke selection** option on the toolbox to revoke the latest selected element.
+
+For example, you selected 3 elements on the webpage, which in order is:
+
+(1) The "Daily Deals" link on the top bar.
+
+(2) The "Shop by category" option.
+
+(3) The "ebay" image (logo).
+
+And now you don't want to select the "ebay" image anymore (3), then you can click the "Revoke selection" option to deselect it, remaining the other 2 elements (1 and 2) be selected:
+
+![image](https://user-images.githubusercontent.com/30287768/218416516-fba9de35-9d20-4d21-99e5-1a7390bb4efc.png)
+
 ## Deselect Element
 
 If you want to cancel the current selection, click the **Deselect** button on the toolbox to deselect **all** selected elements:
 
 ![image](https://user-images.githubusercontent.com/30287768/218412358-dca35a6d-7d5a-4643-8816-9f75fc79d438.png)
+
+
 
 ## Expand Path
 
