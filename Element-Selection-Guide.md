@@ -71,7 +71,7 @@ Then we can click the "Select All" option on the toolbox, or select the 2nd/3rd/
 
 ![image](https://user-images.githubusercontent.com/30287768/218420365-e8b40e30-5821-4a4f-8c49-6e5b6584691e.png)
 
-### Artificially adjust similar elements
+### Artificially Adjust Similar Elements
 
 Sometimes EasySpider may have many options of "Similar Elements", e.g., the following two types of elements can both be similar elements for the link on Google:
 
@@ -98,7 +98,6 @@ Then, click "Select All" option in the toolbox to select all elements.
 An element on a web page may contain many child elements which are useful, such as the following block contains the title, price, discount, number of watchers, warranty, etc. of a product:
 
 ![image](https://user-images.githubusercontent.com/30287768/218428108-ff739422-fbff-40f9-a765-b666e0fd815c.png)
-
 
 Artificially select them one by one is cumbersome, especially when we want to select many elements under a list. Therefore, EasySpider provides the "Select child elements" option for us to select all child elements by one-click. The steps are:
 
