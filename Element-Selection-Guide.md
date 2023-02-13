@@ -71,7 +71,16 @@ Then we can click the "Select All" option on the toolbox, or select the 2nd/3rd/
 
 ![image](https://user-images.githubusercontent.com/30287768/218420365-e8b40e30-5821-4a4f-8c49-6e5b6584691e.png)
 
-### Artifically adjust similar elements
+### Artificially adjust similar elements
 
+Sometimes EasySpider may have many options of "Similar Elements", e.g., the following two types of elements can both be similar elements for the link on Google:
+
+![image](https://user-images.githubusercontent.com/30287768/218422628-110a0915-0022-4424-a7b7-b055887d1218.png)
+
+This is because that elements under (1) are all "links", and elements under (2) **belong to a same parent**.
+
+Under this condition, EasySpider will hint us one type of similar elements, if the hinted elements (such as (2)) are not the actual similar elements we want, we can just select the second intended elements on the web page to let EasySpider change the similar element pattern:
+
+![image](https://user-images.githubusercontent.com/30287768/218424862-cd9bc33f-ece0-49eb-85d3-27e53c5ce511.png)
 
 
