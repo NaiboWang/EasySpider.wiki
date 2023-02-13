@@ -18,9 +18,9 @@ Other Platforms
 
 **Operation Guide**
 
-[Element Selection](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
+Element Selection
 
-- [Waiting Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#waiting-element)
+- [Waiting Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
 
 - [Select Element(s)](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-elements)
 
