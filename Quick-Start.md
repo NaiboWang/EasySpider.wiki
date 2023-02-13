@@ -107,7 +107,7 @@ In the near future, the software will support _Local Mode, which means all task 
 
 ## XPath
 
-Sometimes you may want to change the configurations of the generated operations, to modify task flow, you need to have basic knowledge of [XPath](https://www.w3schools.com/xml/xpath_intro.asp) (which is very easy to understand and study) to know how to write and modify the XPath syntax and structure of [HTML DOM](https://www.w3schools.com/js/js_htmldom.asp).
+Sometimes you may want to change the configurations of the generated operations on the task flow, here you need to have basic knowledge of [XPath](https://www.w3schools.com/xml/xpath_intro.asp) (which is very easy to understand and study) to know how to write and modify the XPath syntax and structure of [HTML DOM](https://www.w3schools.com/js/js_htmldom.asp).
 
 It is very easy to get XPath of elements on the web page, just press **F12** or **Ctrl+Alt+I** on the keyboard to open the dev tools of Chrome/Edge/Firefox, and click the "Inspect" button on the top left corner to locate elements you want by mouse-click:
 
