@@ -59,5 +59,19 @@ And the selection area will also be marked:
 
 ## Auto Similar Element(s) Match
 
-EasySpider support automatically detect similar elements, which is very useful when we want to get data from a list, e.g., to get all product titles/prices on ebay:
+EasySpider support automatically detect similar elements, which is very useful when we want to get data from a list, e.g., to get all product titles/prices on ebay.
+
+Take the above ebay collection task as example, firstly, we select the title of the first product in the list, and we can see all other product titles are marked with blue boarder, which means they are "waiting to be selected":
+
+![image](https://user-images.githubusercontent.com/30287768/218419783-bf4a6e0c-23e1-4956-9eae-43244b20bdf9.png)
+
+Then we can click the "Select All" option on the toolbox, or select the 2nd/3rd/.../n-th matched element by right-click our mouse to select all matched elements:
+
+![image](https://user-images.githubusercontent.com/30287768/218420266-ef51dd80-3cf8-4c22-aa36-5d6e383f7739.png)
+
+![image](https://user-images.githubusercontent.com/30287768/218420365-e8b40e30-5821-4a4f-8c49-6e5b6584691e.png)
+
+### Artifically adjust similar elements
+
+
 
