@@ -35,3 +35,5 @@ Element Selection
 - [Auto Similar Element(s) Match](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#auto-similar-elements-match)
 
 - [Artificially Adjust Similar Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#artificially-adjust-similar-elements)
+
+- [Select Child Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-child-elements)
