@@ -1,24 +1,24 @@
-**Getting Startted**
+## **Getting Started**
 
-[Introduction](https://github.com/NaiboWang/EasySpider/wiki)
+### [Introduction](https://github.com/NaiboWang/EasySpider/wiki)
 
-[Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start)
+### [Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start)
 
-[Video Tutorials](https://github.com/NaiboWang/EasySpider/wiki/Video-Tutorials)
+### [Video Tutorials](https://github.com/NaiboWang/EasySpider/wiki/Video-Tutorials)
 
-Other Platforms
+### Other Platforms
 
 - [Ubuntu](https://github.com/NaiboWang/EasySpider/wiki/Linux-Guide)
 
 - [MacOS](https://github.com/NaiboWang/EasySpider/wiki/MacOS-Guide)
 
-**System Architecture**
+## **System Architecture**
 
-[High Level Design](https://github.com/NaiboWang/EasySpider/wiki/System-Architecture)
+### [High Level Design](https://github.com/NaiboWang/EasySpider/wiki/System-Architecture)
 
-**Operation Guide**
+## **Operation Guide**
 
-* Element Selection
+### Element Selection
 
 - [Waiting Element](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide)
 
@@ -38,4 +38,4 @@ Other Platforms
 
 - [Select Child Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-child-elements)
 
-[Input Text](https://github.com/NaiboWang/EasySpider/wiki/Input-Text)
+### [Input Text](https://github.com/NaiboWang/EasySpider/wiki/Input-Text)
