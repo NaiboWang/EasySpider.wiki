@@ -22,7 +22,7 @@ This section shows the available properties of "Input Text" operation in the Wor
 
 - **Option Name**: the option name, click the "Confirm" button to refresh the name after modification.
 
-- **Use text inside the Loop**: whether enter the texts set in the "Loop" operation instead of the "Input Value" defined in this operation. This option will only appear when "Input Text" operation is inside the "Loop" operation. E.g., we can use this option to input more than one (such as 3) keywords into the "Search" textbox to collect 3 different product information at ebay.com, details will be provided later.
+- **Use text inside the Loop**: whether enter the texts set in the "Loop" operation instead of the "Input Value" defined in this operation. This option will only appear when "Input Text" operation is inside the "Loop" operation. E.g., we can use this option to input more than one (such as 3) keywords into the "Search" textbox to collect 3 different product information at ebay.com.
 
 <!-- An example will be provided here. E.g., when we want to input three keywords into the "Search" textbox of ebay.com, then click "Search" button to get search results, we can define a loop -->
 
