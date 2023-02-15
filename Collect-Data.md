@@ -49,7 +49,7 @@ This section shows the available properties of "Collect Data" operation in the W
 /html/body/div/a[100]
 ```
 
-Then we can use a single XPath to express all the titles:
+And we can use a single XPath to express all these titles:
 
 ```
 /html/body/div/a
