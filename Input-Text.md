@@ -1,4 +1,4 @@
-Under many cases, we may need to enter text on an input box, such as enter the product name on the search box at ebay.com. Here, we will need to define the "Input Text" operation for EasySpider to automatically input text when executing tasks.
+Under many cases, we may need to enter text on an input box, such as enter the product name on the search box at ebay.com. Here, we need to define the "Input Text" operation for EasySpider to automatically input text when executing tasks.
 
 ## Define Operation (at the Task Design stage)
 
