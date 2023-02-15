@@ -23,7 +23,9 @@ Unzip the [EasySpider_0.1.0_windows_amd64.7z](https://github.com/NaiboWang/EasyS
 
 <!-- Firewall set guide -->
 
-**[Notice]** EasySpider requires port 8084 for comminucation, which is very rarely to be occupied by other programs; in case it is in use by other program, try to find and close them before open EasySpider by the way [posted here](https://stackoverflow.com/questions/39632667/how-do-i-kill-the-process-currently-using-a-port-on-localhost-in-windows).
+**[Notice]** EasySpider requires port 8084 for comminucation, which is very rarely to be occupied by other programs; in case it is in use by other program, try to find and close them before open EasySpider by the way [posted here](https://stackoverflow.com/questions/39632667/how-do-i-kill-the-process-currently-using-a-port-on-localhost-in-windows). 
+
+For "EACCES: Permission denied 0.0.0.0:8084" error, please refer to [this page](https://stackoverflow.com/questions/9164915/node-js-eacces-error-when-listening-on-most-ports) to see the solution (just use "net stop winnat" and "net start winnat" command **under admin rights**).
 
 ### Design Task
 
