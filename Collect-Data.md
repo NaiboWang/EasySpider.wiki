@@ -10,7 +10,7 @@ Steps to define the collect/extract data operation are:
 
 2. Select the **Extract element's text** option, or **Collect Inner/Outer Html of this element** option based on your requirements.
 
-![image](https://user-images.githubusercontent.com/30287768/219035236-36cc2c83-8bc5-401d-be5f-0ecd583eb098.png)
+![image](https://user-images.githubusercontent.com/30287768/219034414-3d080df5-c2f1-47d9-9e4b-df6f5dbdcdda.png)
 
 3. The example of parameter will be shown at the Operation Toolbox, we can delete unused text **if needed** by clicking the × mark in the "Delete"
  field.
@@ -19,7 +19,7 @@ Steps to define the collect/extract data operation are:
 
 4. Click the "Confirm Collect" option to confirm.
 
-![image](https://user-images.githubusercontent.com/30287768/219034414-3d080df5-c2f1-47d9-9e4b-df6f5dbdcdda.png)
+![image](https://user-images.githubusercontent.com/30287768/219035236-36cc2c83-8bc5-401d-be5f-0ecd583eb098.png)
 
 Then the "Collect Data" operation will be added to the Workflow Manager.
 
