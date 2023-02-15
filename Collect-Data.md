@@ -10,7 +10,7 @@ Steps to define the collect/extract data operation are:
 
 2. Select the **Extract element's text** option, or **Collect Inner/Outer Html of this element** option based on your requirements.
 
-![image](https://user-images.githubusercontent.com/30287768/219034414-3d080df5-c2f1-47d9-9e4b-df6f5dbdcdda.png)
+![image](https://user-images.githubusercontent.com/30287768/219036251-1cacfcad-de14-4fc9-b69c-3156fb892d87.png)
 
 3. The example of parameter will be shown at the Operation Toolbox, we can delete unused text **if needed** by clicking the × mark in the "Delete"
  field.
