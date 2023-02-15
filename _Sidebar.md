@@ -40,4 +40,6 @@
 
 - [Select Child Elements](https://github.com/NaiboWang/EasySpider/wiki/Element-Selection-Guide#select-child-elements)
 
+### [Click Element](https://github.com/NaiboWang/EasySpider/wiki/Click-Element)
+
 ### [Input Text](https://github.com/NaiboWang/EasySpider/wiki/Input-Text)
