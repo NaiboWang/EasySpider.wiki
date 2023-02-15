@@ -65,7 +65,9 @@ We can see that this XPath can be divided into two parts: a single parent (/html
 
 For example, if we have an element whose HTML source code is:
 
+```
 <div>123<p>456</p>789</div>
+```
 
 Then data extraction results for the four types will be:
 
@@ -75,9 +77,9 @@ Then data extraction results for the four types will be:
 
 I.e., compared to 1, EasySpider will only collect text from directly layer of this element, not collect text from its child(s).
 
-3. outerHTML: <div>123<p>456</p>789</div>
+3. outerHTML: ```<div>123<p>456</p>789</div>```
 
-4. innerHTML: <p>456</p>
+4. innerHTML: ```<p>456</p>```
 
 - **Node Type**: Which kind of data do we want to collect, in total five options: Ordinary Node, Link Text, Link Address, Form Value and Image address. E.g., if we choose "Image address", then EasySpider will collect the image link address from the <img> tag.
 
