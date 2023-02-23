@@ -32,6 +32,24 @@ Then an additional condition operation will be added to the **left most**:
 
 When executing tasks, EasySpider will first check the condition defined in the first (left most) "Condition" operation, if meet, then run operations inside the first operation; otherwise, EasySpider will check the condition defined in the second (from left to right, top to down) condition, if meet, then run operations inside the second operation, and so on.
 
+### Operation Properties
+
+#### For the "IF Condition" operation:
+
+- **Option Name**: the option name, click the "Confirm" button to refresh the name after modification.
+
+- **Seconds after executed**: how long should EasySpider wait after automatically finished the whole IF condition.
+
+### For the "Condition" operation:
+
+- **Option Name**: the option name, click the "Confirm" button to refresh the name after modification.
+
+- **Condition Type**: What kind of condition should be meet in order to execute operations inside this "Condition" operation.
+
+- **Text/Xpath of Element**: parameters of the condition, e.g., if the condition type is "Text inside current page", then we will need to set the text we want to find inside this "Text/Xpath of Element" textbox.
+
+- **Seconds after executed**: how long should EasySpider wait after automatically finished current condition operation.
+
 ### Example Case
 
 For example, we defined 4 "Condition" operations inside an "If Condition" operation:
@@ -43,7 +61,6 @@ Conditions defined in the four conditions are:
 1. Condition1: Text inside current page, text is "Computer".
 
 ![image](https://user-images.githubusercontent.com/30287768/220852185-9d338416-f048-459d-99ad-c1ad853e1a32.png)
-
 
 2. Condition2: Element inside current page, Xpath of element is "//span/a".
 
