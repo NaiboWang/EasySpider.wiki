@@ -19,7 +19,7 @@ programmers. Only a little basic knowledge, such as XPath, is needed to modify t
 
 - UI of Crawler Task design
 
-![image](https://user-images.githubusercontent.com/30287768/216749552-fcbe522a-498d-4a20-91ca-049ad6e17713.png)
+![image](https://user-images.githubusercontent.com/30287768/227064917-a665e181-32b7-4a85-910e-957aab7de38b.png)
 
 - UI of Task Information
 
