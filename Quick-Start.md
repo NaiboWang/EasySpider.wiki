@@ -98,15 +98,6 @@ And see the final collected results in the "Data" folder, which is a ".csv" file
 <img src="https://user-images.githubusercontent.com/30287768/216752829-b9ef4d28-83ef-4d81-af60-3792b5f263b1.png" width=50% height=50%>
 <img src="https://user-images.githubusercontent.com/30287768/216752874-a0093d14-746d-4b31-b329-bda5e7695e47.png" width=10% height=10%>
 
-
-## Change from author's server to your own server
-
-Note the current version uses author's own server, therefore task information will be saved there without any authentication (password) thus everyone from the Internet can access it. Please build your own web server by the code in the folder "ServiceGrid" with MongoDB database to make your task information saved in your own machines. 
-
-After you build your own server, change the "frontEndAddress" and "backEndAddress" item in the "config.ini" configuration file to your own server addresses.
-
-In the near future, the software will support _Local Mode, which means all task information will be saved to user's local machine instead of a web server, then you do not need to build a web server to use the software.
-
 ## XPath
 
 Sometimes you may want to change the configurations of the generated operations on the task flow, here you need to have basic knowledge of [XPath](https://www.w3schools.com/xml/xpath_intro.asp) (which is very easy to understand and study) to know how to write and modify the XPath syntax and structure of [HTML DOM](https://www.w3schools.com/js/js_htmldom.asp).
