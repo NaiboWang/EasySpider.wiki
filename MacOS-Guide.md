@@ -2,11 +2,11 @@ Before you read this guide, please read [Quick Start](https://github.com/NaiboWa
 
 For MacOS, (now support on Intel Chips, please wait for support on arm chips such as M1), after you unzip the .zip file, double click "EasySpider.app" to open it:
 
-![image](https://user-images.githubusercontent.com/30287768/218068337-5fd4225d-040a-48fa-b848-e690fbfe950b.png)
+<img width="102" alt="image" src="https://user-images.githubusercontent.com/30287768/228438915-09a027ed-4cda-4200-abea-74b45af18282.png">
 
 ## Design Task
 
-Because of the MacOS security policy, the system will not allow to run EasySpider at the first time you open it and hint you to move to trash, here you need to click "Cancel":
+Because of the MacOS security policy, the system will not allow you to run EasySpider at the first time you open it and hint you to move to trash, here you need to click "Cancel":
 
 ![image](https://user-images.githubusercontent.com/30287768/217315348-e7d75dfc-3ecc-4546-8bf2-daeb29184f0e.png)
 
@@ -14,6 +14,7 @@ Then open System Preference -> Security and Privacy:
 
 ![image](https://user-images.githubusercontent.com/30287768/217315493-323666c4-2b46-4d7e-8e1f-0f1dee8465e6.png)
 ![image](https://user-images.githubusercontent.com/30287768/217315572-5df7d5a9-7750-4986-9fa5-26ff0f369025.png)
+<img width="201" alt="image" src="https://user-images.githubusercontent.com/30287768/228439027-ccf678f9-d870-4b81-a0ec-dbb70bdb80d7.png">
 
 And click "Open Anyway" (scroll to the bottom if cannot see):
 
