@@ -32,14 +32,14 @@ Just to remember to bring Chrome to the front to select elements on the web page
 
 ## Execute Tasks
 
-For MacOS, you need to artificially run the "./easyspider_executestag" command with some parameters to execute tasks in "Terminal" app in MacOS, which will be prompted when using the GUI:
+For MacOS, you need to artificially run the "./easyspider_executestage" command with some parameters to execute tasks in "Terminal" app in MacOS, which will be prompted when using the GUI:
 
 <img width="501" alt="image" src="https://user-images.githubusercontent.com/30287768/228439403-0bdd8a66-647b-459b-bd4d-a739468611cf.png">
 
 Open the "Terminal" App and change the folder to EasySpider's folder, then run tasks by the prompted command:
 
 ![image](https://user-images.githubusercontent.com/30287768/218069102-f333571c-3821-43d8-ad57-253c4fe32816.png)
-![image](https://user-images.githubusercontent.com/30287768/218069305-f4592ab8-73da-4db4-9d82-af5c0c1d729a.png)
+<img width="807" alt="image" src="https://user-images.githubusercontent.com/30287768/228440226-f91ac89b-485d-4b46-9f7e-96c155fcfb93.png">
 
 Again, the first time you run it, you need to set "Allow Anyway" in System Preference -> Security and Privacy, rerun "./easyspider_executestage EID" command and click "Open Anyway" to run the tasks:
 
