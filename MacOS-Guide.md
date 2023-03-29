@@ -16,7 +16,7 @@ Then open System Preference -> Security and Privacy:
 ![image](https://user-images.githubusercontent.com/30287768/217315572-5df7d5a9-7750-4986-9fa5-26ff0f369025.png)
 <img width="201" alt="image" src="https://user-images.githubusercontent.com/30287768/228439027-ccf678f9-d870-4b81-a0ec-dbb70bdb80d7.png">
 
-And click "Open Anyway" (scroll to the bottom if cannot see):
+Click "Open Anyway" (scroll to the bottom if cannot see):
 
 ![image](https://user-images.githubusercontent.com/30287768/217315629-46ad2015-043b-4d58-9bf7-cea23418ada1.png)
 
