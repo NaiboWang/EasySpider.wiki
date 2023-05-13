@@ -2,11 +2,27 @@
 
 ### 如何定时执行任务
 
-参考以下issue: https://github.com/NaiboWang/EasySpider/issues/22
+https://github.com/NaiboWang/EasySpider/issues/22
 
 ### 如何使用命令行执行任务
 
-参考以下issue: https://github.com/NaiboWang/EasySpider/issues/28
+https://github.com/NaiboWang/EasySpider/issues/28
+
+### 如何无代码可视化的爬取需要登录才能爬的网站
+
+https://www.bilibili.com/video/BV1HV4y1r7v8
+
+### 如何爬需要输入验证码的网站
+
+https://www.bilibili.com/video/BV18c411K7FH
+
+### 流程图执行逻辑解析 - 58同城房源描述采集案例
+
+https://www.bilibili.com/video/BV1YL411z7uW
+
+### MacOS系统设计和执行eBay网站爬虫任务教程
+
+https://www.bilibili.com/video/BV1WL411h71r
 
 ## What is EasySpider
 
