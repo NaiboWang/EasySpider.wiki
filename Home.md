@@ -7,6 +7,9 @@ https://github.com/NaiboWang/EasySpider/issues/22
 ### 如何使用命令行执行任务
 
 https://github.com/NaiboWang/EasySpider/issues/28
+### EasySpider介绍：中国地震台网采集案例
+
+https://www.bilibili.com/video/BV1Fk4y1L7xX/
 
 ### 如何爬取需要登录才能爬的网站
 
