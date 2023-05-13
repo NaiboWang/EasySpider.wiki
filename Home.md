@@ -6,7 +6,7 @@
 
 ### 如何使用命令行执行任务
 
-参考以下issue: https://github.com/NaiboWang/EasySpider/issues/22
+参考以下issue: https://github.com/NaiboWang/EasySpider/issues/28
 
 ## What is EasySpider
 
