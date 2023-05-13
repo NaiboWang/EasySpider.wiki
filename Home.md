@@ -1,12 +1,5 @@
 ## 教程导航
 
-### 如何定时执行任务
-
-https://github.com/NaiboWang/EasySpider/issues/22
-
-### 如何使用命令行执行任务
-
-https://github.com/NaiboWang/EasySpider/issues/28
 ### EasySpider介绍：中国地震台网采集案例
 
 https://www.bilibili.com/video/BV1Fk4y1L7xX/
@@ -30,6 +23,14 @@ https://www.bilibili.com/video/BV1YL411z7uW
 ### MacOS系统设计和执行eBay网站爬虫任务教程
 
 https://www.bilibili.com/video/BV1WL411h71r
+
+### 如何定时执行任务
+
+https://github.com/NaiboWang/EasySpider/issues/22
+
+### 如何使用命令行执行任务
+
+https://github.com/NaiboWang/EasySpider/issues/28
 
 ## What is EasySpider
 
