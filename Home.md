@@ -8,7 +8,7 @@ https://github.com/NaiboWang/EasySpider/issues/22
 
 https://github.com/NaiboWang/EasySpider/issues/28
 
-### 如何无代码可视化的爬取需要登录才能爬的网站
+### 如何爬取需要登录才能爬的网站
 
 https://www.bilibili.com/video/BV1HV4y1r7v8
 
