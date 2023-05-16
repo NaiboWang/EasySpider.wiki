@@ -15,11 +15,11 @@
 ## Command Line Arguments Explanation
 When executing a task from the command line, the program may accept the following arguments:
 
-- --id: Task execution ID. The task file is stored in the execution_instances folder. Default: 0.
-- --saved_file_name: The name of the saved file. If not specified, it defaults to a random number.
-- --read_type: Task reading type. Use remote to read from a server or local to directly read the id.json file from the local execution_instances folder. Default: remote.
-- --server_address: The server address. Only used when --read_type is set to remote. Default value: http://localhost:8074.
-- --user_data: Indicates whether to execute the task with user configuration. Set to 1 for yes or 0 for no. Default value: 0.
-- --config_name: The name of the configuration file. Default value: config.json. The absolute_user_data_folder field in the configuration file records the user's configuration directory. If executing the task with user configuration, specify the configuration directory path in this field of the configuration file.
-- --config_folder: The path to the configuration file. Default is empty, which means the EasySpider root directory.
-- --headless: Indicates whether to run in headless mode, i.e., without displaying the browser interface. Set to 1 for yes or 0 for no. Default value: 0.
+- `--id`: Task execution ID. The task file is stored in the execution_instances folder. Default: 0.
+- `--saved_file_name`: The name of the saved file. If not specified, it defaults to a random number.
+- `--read_type`: Task reading type. Use remote to read from a server or local to directly read the id.json file from the local execution_instances folder. Default: remote.
+- `--server_address`: The server address. Only used when --read_type is set to remote. Default value: http://localhost:8074.
+- `--user_data`: Indicates whether to execute the task with user configuration. Set to 1 for yes or 0 for no. Default value: 0.
+- `--config_name`: The name of the configuration file. Default value: config.json. The absolute_user_data_folder field in the configuration file records the user's configuration directory. If executing the task with user configuration, specify the configuration directory path in this field of the configuration file.
+- `--config_folder`: The path to the configuration file. Default is empty, which means the EasySpider root directory.
+- `--headless`: Indicates whether to run in headless mode, i.e., without displaying the browser interface. Set to 1 for yes or 0 for no. Default value: 0.
