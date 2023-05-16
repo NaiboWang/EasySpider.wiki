@@ -30,6 +30,7 @@ https://github.com/NaiboWang/EasySpider/issues/22
 
 ### 如何使用命令行执行任务
 
+https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
 https://github.com/NaiboWang/EasySpider/issues/28
 
 ## What is EasySpider
