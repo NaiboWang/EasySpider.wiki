@@ -33,6 +33,10 @@ https://github.com/NaiboWang/EasySpider/issues/22
 https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
 https://github.com/NaiboWang/EasySpider/issues/28
 
+### 任务流程有多个提取数据操作时，软件的执行和输出逻辑
+
+https://github.com/NaiboWang/EasySpider/issues/35
+
 ## What is EasySpider
 
 EasySpider is a no-code visual web crawler for no-coders and also experts to crawl data from the World Wide Web. It can design and execute web crawling tasks without coding via GUI. The workflow of a new web crawling task can be visually programmed by following EasySpider's visual wizard on the target webpages using an intuitive point-and-click interface. The generated crawler task can then be easily invoked locally or as a web service. Our EasySpider is cross-platform and flexible to adapt to different web-resources. It also supports advanced configuration for complicated tasks and extension. The whole system is open-sourced and transparent for free-access, which avoids possible privacy leakage.
