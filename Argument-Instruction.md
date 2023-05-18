@@ -7,7 +7,7 @@
 - `--read_type`：任务读取方式，`remote`为从服务器读取，`local`为从本地`execution_instances`文件夹直接读取`id.json`文件。默认：`remote`。如设置成`local`则不需要启动EasySpider本体即可直接执行任务。
 - `--server_address`：服务器地址，只用于当`--read_type`为`remote`的情况下，默认值：`http://localhost:8074`。
 - `--user_data`：是否带用户配置执行任务，`1`为是`0`为否，默认值`0`。
-- `--config_name`：配置文件名称，默认值：`config.json`。配置文件中的`absolute_user_data_folder`字段记录了用户的配置目录，如需要带用户配置执行，则需要在配置文件此字段中指定配置目录路径。
+- `--config_file_name`：配置文件名称，默认值：`config.json`。配置文件中的`absolute_user_data_folder`字段记录了用户的配置目录，如需要带用户配置执行，则需要在配置文件此字段中指定配置目录路径。
 - `--config_folder`： 配置文件所在路径，默认为空，即EasySpider根目录。
 - `--headless`：是否以无头模式，即不显示浏览器界面执行，`1`为是`0`为否，默认值`0`。
 
@@ -20,7 +20,7 @@ When executing a task from the command line, the program may accept the followin
 - `--read_type`: Task reading type. Use `remote` to read from a server or `local` to directly read the `id.json` file from the local `execution_instances` folder. Default: `remote`. If set to `local`, the EasySpider ontology does not need to be started to execute the task directly.
 - `--server_address`: The server address. Only used when `--read_type` is set to `remote`. Default value: `http://localhost:8074`.
 - `--user_data`: Indicates whether to execute the task with user configuration. Set to `1` for yes or `0` for no. Default value: `0`.
-- `--config_name`: The name of the configuration file. Default value: `config.json`. The `absolute_user_data_folder` field in the configuration file records the user's configuration directory. If executing the task with user configuration, specify the configuration directory path in this field of the configuration file.
+- `--config_file_name`: The name of the configuration file. Default value: `config.json`. The `absolute_user_data_folder` field in the configuration file records the user's configuration directory. If executing the task with user configuration, specify the configuration directory path in this field of the configuration file.
 - `--config_folder`: The path to the configuration file. The default is empty, which means the EasySpider root directory.
 - `--headless`: Indicates whether to run in headless mode, i.e., without displaying the browser interface. Set to `1` for yes or `0` for no. Default value: `0`.
 
