@@ -8,6 +8,26 @@ https://www.bilibili.com/video/BV1Fk4y1L7xX/
 
 https://www.bilibili.com/video/BV1HV4y1r7v8
 
+###【重要】自定义条件判断之使用循环项内的JS命令返回值
+
+https://www.bilibili.com/video/BV1mu411x7Nn/
+
+### 如何执行自己写的JS代码和系统代码 （自定义操作）
+
+https://www.bilibili.com/video/BV1qs4y1z7Hc/
+
+### 如何自定义循环和判断条件
+
+https://www.bilibili.com/video/BV1Ys4y1z777/
+
+### 如何对元素和网页截图及命令行执行指南
+
+https://www.bilibili.com/video/BV1dV4y1z764/
+
+### OCR识别元素内容功能
+
+https://www.bilibili.com/video/BV1xz4y1b72D/
+
 ### 如何爬需要输入验证码的网站
 
 https://www.bilibili.com/video/BV18c411K7FH
