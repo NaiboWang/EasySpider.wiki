@@ -48,6 +48,10 @@ https://www.bilibili.com/video/BV1WL411h71r
 
 https://github.com/NaiboWang/EasySpider/issues/22
 
+### 如何通过API调用来获得任务执行ID
+
+https://github.com/NaiboWang/EasySpider/wiki/API-Invoke-Example
+
 ### 如何使用命令行执行任务
 
 https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
