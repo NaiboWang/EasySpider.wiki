@@ -54,8 +54,9 @@ https://github.com/NaiboWang/EasySpider/wiki/API-Invoke-Example
 
 ### 如何使用命令行执行任务
 
-https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
 https://github.com/NaiboWang/EasySpider/issues/28
+https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
+
 
 ### 任务流程有多个提取数据操作时，软件的执行和输出逻辑
 
