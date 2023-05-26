@@ -2,7 +2,7 @@
 
 当使用命令行执行任务时，程序后面的跟的参数说明：
 
-- `--id`：任务执行ID，任务文件存在`execution_instances`文件夹内。默认：`0`。
+- `--id`：任务执行ID，任务文件存在`execution_instances`文件夹内。默认：`[0]`。
 - `--saved_file_name`：保存文件名称，如不指定则默认为随机数。
 - `--read_type`：任务读取方式，`remote`为从服务器读取，`local`为从本地`execution_instances`文件夹直接读取`id.json`文件。默认：`remote`。如设置成`local`则不需要启动EasySpider本体即可直接执行任务。
 - `--server_address`：服务器地址，只用于当`--read_type`为`remote`的情况下，默认值：`http://localhost:8074`。
