@@ -15,7 +15,7 @@
 ## Command Line Arguments Explanation
 When executing a task from the command line, the program may accept the following arguments:
 
-- `--id`: Task execution ID. The task file is stored in the `execution_instances` folder. Default: `0`.
+- `--id`: Task execution ID. The task file is stored in the `execution_instances` folder. Default: `[0]`.
 - `--saved_file_name`: The name of the saved file. If not specified, it defaults to a random number.
 - `--read_type`: Task reading type. Use `remote` to read from a server or `local` to directly read the `id.json` file from the local `execution_instances` folder. Default: `remote`. If set to `local`, the EasySpider ontology does not need to be started to execute the task directly.
 - `--server_address`: The server address. Only used when `--read_type` is set to `remote`. Default value: `http://localhost:8074`.
