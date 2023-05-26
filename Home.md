@@ -57,10 +57,13 @@ https://github.com/NaiboWang/EasySpider/wiki/API-Invoke-Example
 https://github.com/NaiboWang/EasySpider/issues/28
 https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
 
-
 ### 任务流程有多个提取数据操作时，软件的执行和输出逻辑
 
 https://github.com/NaiboWang/EasySpider/issues/35
+
+### 并行多开，同时执行多个任务教程
+
+https://github.com/NaiboWang/EasySpider/wiki/Run-multiple-tasks-in-parallel
 
 ## What is EasySpider
 
