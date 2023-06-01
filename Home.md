@@ -12,6 +12,10 @@ https://www.bilibili.com/video/BV1HV4y1r7v8
 
 https://www.bilibili.com/video/BV1RW4y197ih/
 
+### Ebay样例博客
+
+https://blog.csdn.net/ihero/article/details/130805504
+
 ### 【重要】自定义条件判断之使用循环项内的JS命令返回值
 
 https://www.bilibili.com/video/BV1mu411x7Nn/
