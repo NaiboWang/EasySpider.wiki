@@ -34,7 +34,7 @@ https://emagecompany.com/search.php?key=%E5%8D%8F%E4%BC%9A&page=1&total=360
 命令为：
 
 ```JavaScript
-return arguments[0].nextElementSibling.nextSibling.innerText.includes("免费资源")
+return arguments[0].nextSibling.nextSibling.innerText.includes("免费资源")
 ```
 
 解释：
