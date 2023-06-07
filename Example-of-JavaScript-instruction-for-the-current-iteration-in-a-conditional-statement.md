@@ -19,3 +19,10 @@ return document.evaluate("./td[5]", arguments[0], null, XPathResult.FIRST_ORDERE
 命令中的`./td[5]`是相对当前行`/html/body/div[1]/div[3]/div[1]/div[1]/div[2]/div[1]/div[1]/table[1]/tbody[1]/tr`内部的第5个`td`元素，即`深度`字段的值，`arguments[0]`表示当前行元素，`.singleNodeValue`为取结果的第一个Node节点，后面的`innerText`为元素文本，`indexOf`为字符串查找指令。
 
 
+### 名录产品检索案例
+
+https://emagecompany.com/search.php?key=%E5%8D%8F%E4%BC%9A&page=1&total=360
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/5a4d1702-04e3-4a36-9d33-f7a2dd56b0ab)
+
+
