@@ -16,6 +16,10 @@ https://www.bilibili.com/video/BV1RW4y197ih/
 
 https://blog.csdn.net/ihero/article/details/130805504
 
+### 多种选中子元素模式区别展示+将最后一次提取到的数据作为变量进行输入+定时执行任务展示
+
+https://www.bilibili.com/video/BV14V4y1m7iL/
+
 ### 【重要】自定义条件判断之使用循环项内的JS命令返回值
 
 https://www.bilibili.com/video/BV1mu411x7Nn/
@@ -72,6 +76,10 @@ https://github.com/NaiboWang/EasySpider/issues/35
 ### 并行多开，同时执行多个任务教程
 
 https://github.com/NaiboWang/EasySpider/wiki/Run-multiple-tasks-in-parallel
+
+### 当前循环项包含元素的XPATH的写法
+
+https://github.com/NaiboWang/EasySpider/wiki/%E5%BD%93%E5%89%8D%E5%BE%AA%E7%8E%AF%E9%A1%B9%E5%8C%85%E5%90%AB%E5%85%83%E7%B4%A0%E7%9A%84XPATH%E7%9A%84%E5%86%99%E6%B3%95
 
 ## What is EasySpider
 
