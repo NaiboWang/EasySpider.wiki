@@ -4,6 +4,10 @@
 
 https://www.bilibili.com/video/BV1Fk4y1L7xX/
 
+### 自动/手动同类型元素匹配功能说明
+
+https://www.bilibili.com/video/BV1pu411a7pK/
+
 ### 如何爬取需要登录才能爬的网站
 
 https://www.bilibili.com/video/BV1HV4y1r7v8
