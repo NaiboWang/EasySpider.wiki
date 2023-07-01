@@ -29,7 +29,7 @@
 9. 针对cloudflare等变态网站，可以使用undetected_selenium即uc库进行处理：https://bigspy.com/adspy/facebook/?app_type=3
 10. 新增默认索引位置使用last()从后往前数的XPath提示。
 11. 操作后等待时长可设置为设定时间的50%-150%的随机等待。
-12. 任务执行后默认生成python代码。
+12. 软件包内自带python源代码。
 13. 可获取当前页面Cookie，可修改Cookie。
 14. 更改点击元素方式，真正模拟现实世界鼠标点击操作。
 15. 通用参数设置：每采集多少条本地写入一次，默认为10。
