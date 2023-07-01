@@ -3,7 +3,7 @@
 3. 通用参数设置：每采集多少条本地写入一次，默认为10。
 4. 处理iFrame。
 5. 读取Excel作为输入字段。
-6. 针对cloudfare等变态网站，使用undetected_selenium即uc库进行处理：https://bigspy.com/adspy/facebook/?app_type=3
+6. 针对cloudfare等变态网站，使用undetected_selenium即uc库进行处理：https://turnstile.zeroclover.io/
 7. 获取当前页面Cookie，可修改Cookie。
 8. 执行系统命令如果失败会打印错误信息，修复了MacOS和Linux下系统命令执行失败的Bug。
 9. 新增默认索引位置使用last()从后往前数的XPath提示。
