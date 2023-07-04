@@ -4,9 +4,9 @@
 
 https://www.bilibili.com/video/BV1th411A7ey/
 
-### 自动/手动同类型元素匹配功能说明
+### 设置页面向下滚动
 
-https://www.bilibili.com/video/BV1pu411a7pK/
+https://www.bilibili.com/video/BV1G14y1o7Qa/
 
 ### 如何爬取需要登录才能爬的网站
 
@@ -84,6 +84,10 @@ https://github.com/NaiboWang/EasySpider/wiki/Run-multiple-tasks-in-parallel
 ### 当前循环项包含元素的XPATH的写法
 
 https://github.com/NaiboWang/EasySpider/wiki/%E5%BD%93%E5%89%8D%E5%BE%AA%E7%8E%AF%E9%A1%B9%E5%8C%85%E5%90%AB%E5%85%83%E7%B4%A0%E7%9A%84XPATH%E7%9A%84%E5%86%99%E6%B3%95
+
+### Python代码运算后的结果作为文本框的输入
+
+https://www.bilibili.com/video/BV1kF411R7VJ/
 
 ## What is EasySpider
 
