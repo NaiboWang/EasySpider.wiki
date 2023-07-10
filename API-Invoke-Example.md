@@ -1,6 +1,6 @@
 ### POSTMAN示例
 
-假设有3个输入参数可以被修改，其**调用名称**分别为：`urlList_0`，`loopTimes_循环_1`，`inputText_2`分别表示`打开网页`操作的网址列表，`循环点击下一页`操作的点击次数以及`输入文字`操作的输入值，我们分别要输入的值示例如下：
+假设有3个输入参数可以被修改，其**调用名称**分别为：`urlList_0`，`loopTimes_循环_1`，`inputText_2`，分别表示`打开网页`操作的网址列表，`循环点击下一页`操作的点击次数以及`输入文字`操作的输入值，我们分别要输入示例值如下：
 
 <img src="https://github.com/NaiboWang/EasySpider/assets/30287768/e9b1b320-067d-4ce2-9195-7c01477f60d9" width=70% />
 
@@ -31,8 +31,6 @@ cd 你的EasySpider文件夹，如cd D:\Document\Projects\EasySpider
 ./EasySpider/resources/app/chrome_win64/easyspider_executestage.exe --id [37] --user_data 0 --server_address http://localhost:8074 --config_folder "D:/Document/Projects/EasySpider/ElectronJS/" --headless 0 --read_type remote --config_file_name config.json --saved_file_name 
 ```
 
-### Python代码示例
-
 ### JavaScript代码示例
 
 如果想要通过API调用的方式获得任务执行ID，可以参考以下文件：
@@ -42,15 +40,22 @@ https://github.com/NaiboWang/EasySpider/blob/v0.3.1/ElectronJS/src/taskGrid/invo
 参考此文件的第237行开始的`localExecuteInstant`方法的POST调用案例：
 
 ```JavaScript
-var para = {};
-var t = $('#form').serializeArray();
+
+let para = {};
+let t = $('#form').serializeArray();
 t.forEach(function (item, index) {
     para[item.name] = item.value;
 });
-$.post("http://localhost:8074/invokeTask", {
+let message = {
        id: TASKID, //这里写任务ID号，如1
        paras: JSON.stringify(para)
-}, function (EID) {
+}
+//这里本质上就是在生成一个对象，示例的message内容为：
+//{
+//  "id": 157,
+//  "paras": '{"urlList_0":"https://www.jd.com","loopTimes_循环_1":"0","inputText_2":""}'
+//}
+$.post("http://localhost:8074/invokeTask", message, function (EID) {
    console.log("任务ID为：", EID);
 });
 ```
@@ -61,3 +66,4 @@ $.post("http://localhost:8074/invokeTask", {
 
 https://github.com/NaiboWang/EasySpider/blob/v0.3.1/ElectronJS/server.js
 
+### Python代码示例
