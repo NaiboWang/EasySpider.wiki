@@ -1,4 +1,4 @@
-### POSTMAN示例
+## POSTMAN示例
 
 假设有3个输入参数可以被修改，其**调用名称**分别为：`urlList_0`，`loopTimes_循环_1`，`inputText_2`，分别表示`打开网页`操作的网址列表，`循环点击下一页`操作的点击次数以及`输入文字`操作的输入值，我们分别要输入示例值如下：
 
@@ -31,7 +31,7 @@ cd 你的EasySpider文件夹，如cd D:\Document\Projects\EasySpider
 ./EasySpider/resources/app/chrome_win64/easyspider_executestage.exe --id [37] --user_data 0 --server_address http://localhost:8074 --config_folder "D:/Document/Projects/EasySpider/ElectronJS/" --headless 0 --read_type remote --config_file_name config.json --saved_file_name 
 ```
 
-### JavaScript代码示例
+## JavaScript代码示例
 
 如果想要通过API调用的方式获得任务执行ID，可以参考以下文件：
 
@@ -62,8 +62,11 @@ $.post("http://localhost:8074/invokeTask", message, function (EID) {
 
 以上`POST`请求将返回任务执行ID`execution_ID`，接下来使用命令行传入此ID即可执行任务。
 
+## 后台处理逻辑
+
 后台处理逻辑在以下文件的第223行：
 
 https://github.com/NaiboWang/EasySpider/blob/v0.3.1/ElectronJS/server.js
 
-### Python代码示例
+后台处理参数的本质就是将`tasks`文件夹内的任务的`.json`文件中的默认的参数替换为给定的输入参数值，其余内容保持不变并在`execution_instances`文件夹内生成新的任务`.json`文件，然后供程序调用。
+
