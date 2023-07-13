@@ -42,7 +42,7 @@ https://www.bilibili.com/video/BV1dV4y1z764/
 
 ### OCR识别元素内容功能
 
-https://www.bilibili.com/video/BV1xz4y1b72D/
+https://www.bilibili.com/video/BV1GP411y7u4/
 
 ### 如何爬需要输入验证码的网站
 
