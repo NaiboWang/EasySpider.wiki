@@ -10,7 +10,7 @@
 - `--config_file_name`：配置文件名称，默认值：`config.json`。配置文件中的`absolute_user_data_folder`字段记录了用户的配置目录，如需要带用户配置执行，则需要在配置文件此字段中指定配置目录路径。
 - `--config_folder`： 配置文件所在路径，默认为空，即EasySpider根目录。
 - `--headless`：是否以无头模式，即不显示浏览器界面执行，`1`为是`0`为否，默认值`0`。
-
+- `--keyboard`：是否要监听键盘以实现暂停功能，如果不监听则无法暂停程序，但适用于Debug或者需要程序执行完成自动退出的情况。`1`为是`0`为否，默认值`1`。
 
 ## Command Line Arguments Explanation
 When executing a task from the command line, the program may accept the following arguments:
@@ -23,5 +23,5 @@ When executing a task from the command line, the program may accept the followin
 - `--config_file_name`: The name of the configuration file. Default value: `config.json`. The `absolute_user_data_folder` field in the configuration file records the user's configuration directory. If executing the task with user configuration, specify the configuration directory path in this field of the configuration file.
 - `--config_folder`: The path to the configuration file. The default is empty, which means the EasySpider root directory.
 - `--headless`: Indicates whether to run in headless mode, i.e., without displaying the browser interface. Set to `1` for yes or `0` for no. Default value: `0`.
-
+- `--keyboard`: Determines whether to listen to the keyboard to implement pause functionality. If not listening, the program cannot be paused, but it's suitable for Debug or situations where the program needs to complete execution and exit automatically. `1` means "yes", `0` means "no", the default value is `1`.
 
