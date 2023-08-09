@@ -38,7 +38,7 @@ https://www.bilibili.com/video/BV1Ys4y1z777/
 
 ### 如何对元素和网页截图及命令行执行指南
 
-https://www.bilibili.com/video/BV1dV4y1z764/
+https://www.bilibili.com/video/BV1ch4y1E7cn/
 
 ### OCR识别元素内容功能
 
