@@ -23,7 +23,7 @@ self.myVar = "-1"
 <img src="https://github.com/NaiboWang/EasySpider/assets/30287768/b0387ac9-dd1b-4e90-a797-e6fa630e1d9a" width=40% />
 
 
-5. 在`提取数据`后，添加`条件判断`，最左边的`条件分支`的条件类型为`eval操作`，内容如下，来判断新提取的字段内容是否和自定义的`myVar`变量中保存的值一致：
+5. 在`提取数据`操作后，添加`条件判断`，最左边的`条件分支`的条件类型为`eval操作`，内容如下，来判断新提取的字段内容是否和自定义的`myVar`变量中保存的值一致：
 
 ```
 self.myVar == self.outputParameters["检测字段"]
