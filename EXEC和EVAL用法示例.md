@@ -37,7 +37,7 @@ self.myVar == self.outputParameters["检测字段"]
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/99652765-324e-4b26-95a6-d17c89efe00f)
 
-6. 最后，设置`条件判断`操作中的的第二个条件分支，即从左往右数第二个条件分支，条件类型为`无条件`，内部操作插入一个`自定义操作`，执行模式为`exec操作`，将自定义的`myVar`变量存储当前页面指定元素的文本，用`self.outputParameters["字段名"]`来保存刚刚提取到的字段值：
+6. 最后，设置`条件判断`操作中的的第二个条件分支，即从左往右数第二个条件分支，条件类型为`无条件`，分支内部插入一个`自定义操作`，执行模式为`exec操作`，将自定义的`myVar`变量值修改为当前页面指定元素的文本，这里即用`self.outputParameters["字段名"]`来保存刚刚提取到的字段值：
 
 ```
 self.myVar = self.outputParameters["检测字段"]
