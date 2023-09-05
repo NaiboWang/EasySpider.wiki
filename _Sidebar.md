@@ -4,6 +4,8 @@ Click `Pages` above to see more pages
 
 ### [TODO](https://github.com/NaiboWang/EasySpider/wiki/TODO)
 
+### [EXEC/EVAL](https://github.com/NaiboWang/EasySpider/wiki/EXEC%E5%92%8CEVAL%E7%94%A8%E6%B3%95%E7%A4%BA%E4%BE%8B)
+
 ### [Introduction](https://github.com/NaiboWang/EasySpider/wiki)
 
 ### [Quick Start](https://github.com/NaiboWang/EasySpider/wiki/Quick-Start)
