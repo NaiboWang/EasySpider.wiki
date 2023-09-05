@@ -1,6 +1,6 @@
 此案例的任务示例JSON文件在这里：https://github.com/NaiboWang/EasySpider/blob/master/Examples/Exec%20and%20Eval.json
 
-需求：一直不停地翻页的情况下，检测到页面`//div[1]`元素的内容不再变化时停止循环翻页。
+需求：一直不停的翻页的情况下，检测到页面`//div[1]`元素的内容不再变化时停止循环翻页。
 
 操作流程（0.5.0及以上版本）：
 
