@@ -29,7 +29,7 @@ self.myVar = "-1"
 self.myVar == self.outputParameters["检测字段"]
 ```
 
-其中，`self.outputParameters["检测字段"]`即表示字段`检测字段`的值。
+其中，`self.outputParameters["检测字段"]`即表示字段`检测字段`的最新提取到的值。
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/d809a2ca-19f2-4e29-b77f-b618cbd7ef7c)
 
