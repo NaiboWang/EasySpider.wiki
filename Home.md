@@ -80,7 +80,7 @@ https://github.com/NaiboWang/EasySpider/issues/35
 
 ### 并行多开，同时执行多个任务教程
 
-https://github.com/NaiboWang/EasySpider/wiki/Run-multiple-tasks-in-parallel
+https://www.bilibili.com/video/BV1Dj411b77M/
 
 ### 当前循环项包含元素的XPATH的写法
 
