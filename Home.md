@@ -10,11 +10,11 @@ https://www.bilibili.com/video/BV1G14y1o7Qa/
 
 ### 如何爬取需要登录才能爬的网站
 
-https://www.bilibili.com/video/BV1HV4y1r7v8
+https://www.bilibili.com/video/BV1BN411t71C/
 
 ### 实战采集汽车网文章内容并下载文章内图片
 
-https://www.bilibili.com/video/BV1RW4y197ih/
+https://www.bilibili.com/video/BV14u4y1x7S5/
 
 ### Ebay样例博客
 
@@ -22,19 +22,19 @@ https://blog.csdn.net/ihero/article/details/130805504
 
 ### 多种选中子元素模式区别展示+将最后一次提取到的数据作为变量进行输入+定时执行任务展示
 
-https://www.bilibili.com/video/BV14V4y1m7iL/
+https://www.bilibili.com/video/BV1N94y1a7Lp/
 
 ### 【重要】自定义条件判断之使用循环项内的JS命令返回值
 
-https://www.bilibili.com/video/BV1mu411x7Nn/
+https://www.bilibili.com/video/BV18C4y1V7J7/
 
 ### 如何执行自己写的JS代码和系统代码 （自定义操作）
 
-https://www.bilibili.com/video/BV1qs4y1z7Hc/
+https://www.bilibili.com/video/BV1UH4y1f7BM/
 
 ### 如何自定义循环和判断条件
 
-https://www.bilibili.com/video/BV1Ys4y1z777/
+https://www.bilibili.com/video/BV18w411a77e/
 
 ### 如何对元素和网页截图及命令行执行指南
 
@@ -46,19 +46,19 @@ https://www.bilibili.com/video/BV1GP411y7u4/
 
 ### 如何爬需要输入验证码的网站
 
-https://www.bilibili.com/video/BV18c411K7FH
+https://www.bilibili.com/video/BV1Rw411C7Hs/
 
 ### 如何切换IP池和使用隧道IP - 打开详情页采集案
 
-https://www.bilibili.com/video/BV1KT411t79n
+https://www.bilibili.com/video/BV1zw411w7BN/
 
 ### 流程图执行逻辑解析 - 58同城房源描述采集案例
 
-https://www.bilibili.com/video/BV1YL411z7uW
+https://www.bilibili.com/video/BV14N4y1o73Y/
 
 ### MacOS系统设计和执行eBay网站爬虫任务教程
 
-https://www.bilibili.com/video/BV1WL411h71r
+https://www.bilibili.com/video/BV1E34y137fT/
 
 ### 如何定时执行任务
 
