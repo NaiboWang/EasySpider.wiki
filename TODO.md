@@ -10,3 +10,4 @@
 9. 点击元素和移动到元素的默认名称更改为点击/移动到的元素的文本值。
 10. 写教程：
 ![c7d2811b7b54c5934b4e13d2acbacd67](https://github.com/NaiboWang/EasySpider/assets/30287768/85cae39f-2efd-4256-ad13-775245d62638)
+11. Http调用执行。
