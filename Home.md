@@ -1,5 +1,9 @@
 ## 教程导航
 
+### Issues中的文档和示例（作为下面的补充）
+
+https://github.com/NaiboWang/EasySpider/issues?q=label%3Adocumentation+
+
 ### EasySpider介绍：中国地震台网采集案例
 
 https://www.bilibili.com/video/BV1th411A7ey/
