@@ -1,6 +1,6 @@
 ## 教程导航
 
-### Issues中的文档和示例（作为下面的补充）
+### Issues中的文档和示例（作为下面问题的补充）
 
 https://github.com/NaiboWang/EasySpider/issues?q=label%3Adocumentation+
 
