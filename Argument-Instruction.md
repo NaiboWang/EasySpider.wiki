@@ -10,8 +10,8 @@
 - `--config_file_name`：配置文件名称，默认值：`config.json`。配置文件中的`absolute_user_data_folder`字段记录了用户的配置目录，如需要带用户配置执行，则需要在配置文件此字段中指定配置目录路径。
 - `--config_folder`： 配置文件所在路径，默认为空，即EasySpider根目录。
 - `--headless`：是否以无头模式，即不显示浏览器界面执行，`1`为是`0`为否，默认值`0`。
-- `--keyboard`：是否要监听键盘以实现暂停功能，如果不监听则无法暂停程序，但适用于Debug或者需要程序执行完成自动退出的情况。`1`为是`0`为否，默认值`1`。
-- `--pause_key`：暂停/继续任务执行需要长按的键，可在想要多开时修改按键以分别控制不同任务，也可在保存任务窗口中修改。默认值`p`。
+- `--keyboard`：是否要监听键盘以实现暂停功能，如果不监听则无法暂停程序，但适用于Debug或者需要程序执行完成自动退出的情况。`1`为是`0`为否，默认值`1`，适用版本：0.5.0及以上。
+- `--pause_key`：暂停/继续任务执行需要长按的键，可在想要多开时修改按键以分别控制不同任务，也可在保存任务窗口中修改。默认值`p`，适用版本：0.6.0及以上。
 
 ## Command Line Arguments Explanation
 When executing a task from the command line, the program may accept the following arguments:
