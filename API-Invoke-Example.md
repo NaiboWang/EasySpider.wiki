@@ -13,7 +13,7 @@
   - `id`: 任务的id号，在API调用网址后面写了`id=ID`: 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/a1e4233c-b1f5-490f-9d0c-1de5d0a2670e)
 
-  - `params`: 一个键值对对象，包含了所有输入参数的`键:值`形式(0.5.0及之前版本请使用`paras`)，如：
+  - `params`: 一个键值对对象，包含了所有输入参数的`键:值`形式(0.5.0及之前版本请使用`params`)，如：
 
     `{"urlList_0":"https://www.baidu.com/s?wd=1\r\nhttps://www.baidu.com/s?wd=1\r\nhttps://www.baidu.com/s?wd=3","loopTimes_循环_1":"15","inputText_2":"TEST"}`
 
@@ -43,19 +43,19 @@ https://github.com/NaiboWang/EasySpider/blob/v0.3.1/ElectronJS/src/taskGrid/invo
 
 ```JavaScript
 
-let para = {};
+let param = {};
 let t = $('#form').serializeArray();
 t.forEach(function (item, index) {
-    para[item.name] = item.value;
+    param[item.name] = item.value;
 });
 let message = {
        id: TASKID, //这里写任务ID号，如1
-       paras: JSON.stringify(para)
+       params: JSON.stringify(param)
 }
 //这里本质上就是在生成一个对象，示例的message内容为：
 //{
 //  "id": 157,
-//  "paras": '{"urlList_0":"https://www.jd.com","loopTimes_循环_1":"0","inputText_2":""}'
+//  "params": '{"urlList_0":"https://www.jd.com","loopTimes_循环_1":"0","inputText_2":""}'
 //}
 $.post("http://localhost:8074/invokeTask", message, function (EID) {
    console.log("任务ID为：", EID);
