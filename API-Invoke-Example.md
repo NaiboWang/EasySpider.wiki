@@ -19,7 +19,7 @@
 
 示例截图如下：
    
-![image](https://github.com/NaiboWang/EasySpider/assets/30287768/3401c49b-27e1-44f0-9e2e-7cbc7f5367f4)
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/5e915915-685b-48c4-8647-39e7d8f82d01)
 
 
 全部配置完成后点击发送请求按钮，如果成功，会得到一个任务ID号：
