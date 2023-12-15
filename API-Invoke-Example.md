@@ -11,7 +11,7 @@
 - Body字段类型：`x-www-form-urlencoded`
 - 键值对：
   - `id`: 任务的id号，在API调用网址后面写了`id=ID`: 
-![image](https://github.com/NaiboWang/EasySpider/assets/30287768/a1e4233c-b1f5-490f-9d0c-1de5d0a2670e)
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/5e915915-685b-48c4-8647-39e7d8f82d01)
 
   - `params`: 一个键值对对象，包含了所有输入参数的`键:值`形式(0.5.0及之前版本请使用`params`)，如：
 
