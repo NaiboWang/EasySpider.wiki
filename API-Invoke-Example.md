@@ -13,7 +13,9 @@
   - `id`: 任务的id号，在API调用网址后面写了`id=ID`: 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/f295492f-66e5-4db5-9ae3-50bed25c8d5c)
 
-  - `params`: 一个键值对对象，包含了所有输入参数的`键:值`形式(0.5.0及之前版本请使用`params`)，如：
+  - `EID`：已存在的任务执行ID，如果传递了此值，则为覆盖模式，新的配置将会覆盖原执行ID对应的配置文件（0.6.0以上支持）。
+
+  - `params`: 一个键值对对象，包含了所有输入参数的`键:值`形式(0.5.0及之前版本请使用`paras`)，如：
 
     `{"urlList_0":"https://www.baidu.com/s?wd=1\r\nhttps://www.baidu.com/s?wd=1\r\nhttps://www.baidu.com/s?wd=3","loopTimes_循环_1":"15","inputText_2":"TEST"}`
 
@@ -50,11 +52,13 @@ t.forEach(function (item, index) {
 });
 let message = {
        id: TASKID, //这里写任务ID号，如1
+       EID: "1", //已存在的任务执行ID，可不设置表示新增一个配置，如果设置则表示覆盖此EID对应的配置
        params: JSON.stringify(param)
 }
 //这里本质上就是在生成一个对象，示例的message内容为：
 //{
 //  "id": 157,
+//  "EID": 1,
 //  "params": '{"urlList_0":"https://www.jd.com","loopTimes_循环_1":"0","inputText_2":""}'
 //}
 $.post("http://localhost:8074/invokeTask", message, function (EID) {
