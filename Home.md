@@ -114,6 +114,10 @@ https://github.com/NaiboWang/EasySpider/wiki/%E6%89%A7%E8%A1%8CJavaScript%E8%AF%
 
 https://github.com/NaiboWang/EasySpider/wiki/%E8%B0%83%E6%95%B4%E6%B5%8F%E8%A7%88%E5%99%A8%E7%AA%97%E5%8F%A3%E5%A4%A7%E5%B0%8F&%E6%9C%80%E5%A4%A7%E5%8C%96%E6%B5%8F%E8%A7%88%E5%99%A8%E7%AA%97%E5%8F%A3
 
+### 操作台挡住登录页面的处理办法
+
+https://github.com/NaiboWang/EasySpider/wiki/%E6%93%8D%E4%BD%9C%E5%8F%B0%E6%8C%A1%E4%BD%8F%E7%99%BB%E5%BD%95%E9%A1%B5%E9%9D%A2%E7%9A%84%E5%A4%84%E7%90%86%E5%8A%9E%E6%B3%95
+
 ## What is EasySpider
 
 EasySpider is a no-code visual web crawler for no-coders and also experts to crawl data from the World Wide Web. It can design and execute web crawling tasks without coding via GUI. The workflow of a new web crawling task can be visually programmed by following EasySpider's visual wizard on the target webpages using an intuitive point-and-click interface. The generated crawler task can then be easily invoked locally or as a web service. Our EasySpider is cross-platform and flexible to adapt to different web-resources. It also supports advanced configuration for complicated tasks and extension. The whole system is open-sourced and transparent for free-access, which avoids possible privacy leakage.
