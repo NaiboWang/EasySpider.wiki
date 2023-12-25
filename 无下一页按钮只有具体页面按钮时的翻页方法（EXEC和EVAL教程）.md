@@ -25,3 +25,12 @@ self.page = 2
 4. 此时，鼠标右键选中第2页的页码按钮，点击`确认设置翻页操作`，生成默认的翻页设置：
 
 <img src="https://github.com/NaiboWang/EasySpider/assets/30287768/9c066aed-5bb1-47ed-8afc-1b279f0dea5e" width=50%>
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/3f510607-0742-423f-8156-dbd9b358f2a6)
+
+5. 将上图中默认生成的XPath的`li[2]`改为`li[eval("self.page")]`，即将2替换成我们的自定义变量`self.page`：
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/e75a8de5-6465-4d6a-8c48-c5f68d07eb20)
+
+即整个XPath变成了：`//*[contains(@class, "pagination")]/ul[1]/li[eval("self.page")]/a[1]`。
+
