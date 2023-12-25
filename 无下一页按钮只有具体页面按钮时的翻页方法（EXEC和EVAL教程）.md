@@ -8,7 +8,7 @@
 
 A. 简单方案：选中页码1按钮 -> 选中全部 -> 循环点击每个链接：
 
-<img src="https://github.com/NaiboWang/EasySpider/assets/30287768/541a102d-a56a-4438-82f9-5a88b66c6681" width=50%>
+<img src="https://github.com/NaiboWang/EasySpider/assets/30287768/541a102d-a56a-4438-82f9-5a88b66c6681" width=80%>
 
 但这种方式不常用，因为最多只能点击固定次数，如上图中的11次，而且后面会点击到其他如尾页的按钮，所以放弃。
 
