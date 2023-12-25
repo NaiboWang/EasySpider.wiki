@@ -52,7 +52,7 @@ self.page += 1
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/a827e6b4-bb3e-41e0-abff-26d847204eec)
 
-如果页码结构发生变化，可以把上面的代码写的复杂一些，如：
+如果不同页数的翻页页码结构发生变化，可以把上面的代码写的复杂一些，如：
 
 ```Python
 # 对于中国地震台网：https://www.ceic.ac.cn/history，由于从第二页开始他的页码结构会发生变化，因此实际上应该这样写才符合中国地震台网的实际场景：
