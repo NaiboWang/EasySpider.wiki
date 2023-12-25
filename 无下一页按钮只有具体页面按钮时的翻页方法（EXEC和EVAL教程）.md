@@ -18,6 +18,10 @@ self.page = 2
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/5f4e0005-f5dd-4e35-9bf7-edd4453cd7b0)
 
-3. 正常设计提取数据流程，设置
+3. 正常设计提取数据流程，设计完成后浏览器操作台会自动提示是否要设置翻页操作，点击`设置翻页操作`选项：
 
-4. 在设计阶段先选中第2页的页码按钮，操作台选择`循环点击该链接`选项，生成一个
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/c5e4a10c-56db-4282-b416-4df079a0df6f)
+
+4. 此时，鼠标右键选中第2页的页码按钮，点击`确认设置翻页操作`，生成默认的翻页设置：
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/9c066aed-5bb1-47ed-8afc-1b279f0dea5e)
