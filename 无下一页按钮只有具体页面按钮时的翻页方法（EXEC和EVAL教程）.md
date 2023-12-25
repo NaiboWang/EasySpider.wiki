@@ -32,5 +32,21 @@ self.page = 2
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/e75a8de5-6465-4d6a-8c48-c5f68d07eb20)
 
-即整个XPath变成了：`//*[contains(@class, "pagination")]/ul[1]/li[eval("self.page")]/a[1]`。
+此时整个XPath变成了：`//*[contains(@class, "pagination")]/ul[1]/li[eval("self.page")]/a[1]`，实际运行时，第一次循环的XPath会被替换为`//*[contains(@class, "pagination")]/ul[1]/li[2]/a[1]`。
+
+6. 在`点击2`操作后面，添加`自定义操作`，类型为`在执行环境下运行Python代码（exec操作）`，代码内容为：
+
+```Python
+self.page += 1
+```
+
+即将自定义的页面变量`self.page`的值+1，则下次循环的XPath会被替换为`//*[contains(@class, "pagination")]/ul[1]/li[3]/a[1]`，以此类推：
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/a827e6b4-bb3e-41e0-abff-26d847204eec)
+
+全部流程：
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/db9aab7b-cff2-40d1-8f07-b41d38cba484)
+
+
 
