@@ -1,4 +1,4 @@
-示例任务文件：[290.json](https://github.com/NaiboWang/EasySpider/files/13680600/290.json)，可直接放入`tasks`文件夹内读取此文件。
+本教程示例任务文件（0.6.0及以上版本）：[290.json](https://github.com/NaiboWang/EasySpider/files/13680600/290.json)，可直接放入`tasks`文件夹内读取此文件。
 
 需求：部分页面下没有“下一页”按钮，翻页只能通过在第1页点击页码按钮2，在第2页点击页码按钮3……来实现。
 
@@ -18,4 +18,6 @@ self.page = 2
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/5f4e0005-f5dd-4e35-9bf7-edd4453cd7b0)
 
-3. 
+3. 正常设计提取数据流程，设置
+
+4. 在设计阶段先选中第2页的页码按钮，操作台选择`循环点击该链接`选项，生成一个
