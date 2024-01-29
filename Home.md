@@ -16,6 +16,10 @@ https://www.bilibili.com/video/BV1G14y1o7Qa/
 
 https://www.bilibili.com/video/BV1BN411t71C/
 
+### 循环点击列表中每个链接进入详情页采集详情页内容+设计时动态调试+动态JS
+
+https://www.bilibili.com/video/BV12V411D7RZ/
+
 ### 实战采集汽车网文章内容并下载文章内图片
 
 https://www.bilibili.com/video/BV14u4y1x7S5/
