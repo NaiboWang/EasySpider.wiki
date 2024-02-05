@@ -28,7 +28,7 @@
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/e4bcfb74-f541-4be7-83ac-234f3d3ce60b)
 
-即可通过此ID，配合命令行执行的命令来执行任务，如执行任务ID号为3的命令为：
+即可通过此ID，配合命令行执行的命令来执行任务，如执行任务ID号为37的命令为：
 
 ```
 cd 你的EasySpider文件夹，如cd D:\Document\Projects\EasySpider
