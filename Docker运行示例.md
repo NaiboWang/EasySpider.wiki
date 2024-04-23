@@ -17,4 +17,4 @@ pip3 install -r requirements.txt
 python easyspider_executestage.py --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
 ```
 
-以上为local模式示例，把--docker_driver后面写远程docker的网址，默认是http://localhost:4444/wd/hub，--read_type local则需要从本地的execution_instances文件夹里读取0.json文件。
+以上为local模式示例，在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`，`--read_type local`则需要从本地的`execution_instances`文件夹里读取`0.json`文件。
