@@ -12,6 +12,7 @@
 - `--headless`：是否以无头模式，即不显示浏览器界面执行，`1`为是`0`为否，默认值`0`。
 - `--keyboard`：是否要监听键盘以实现暂停功能，如果不监听则无法暂停程序，但适用于Debug或者需要程序执行完成自动退出的情况。`1`为是`0`为否，默认值`1`，适用版本：0.5.0及以上。
 - `--pause_key`：暂停/继续任务执行需要长按的键，可在想要多开时修改按键以分别控制不同任务，也可在保存任务窗口中修改。默认值`p`，适用版本：0.6.0及以上。
+- `--docker_driver`：是否使用docker执行，常用于Linux环境中，如果需要，请指定docker容器地址，如`http://localhost:4444/wd/hub`，默认值为空表示不使用docker执行。
 
 ## Command Line Arguments Explanation
 When executing a task from the command line, the program may accept the following arguments:
@@ -26,4 +27,4 @@ When executing a task from the command line, the program may accept the followin
 - `--headless`: Indicates whether to run in headless mode, i.e., without displaying the browser interface. Set to `1` for yes or `0` for no. Default value: `0`.
 - `--keyboard`: Determines whether to listen to the keyboard to implement pause functionality. If not listening, the program cannot be paused, but it's suitable for Debug or situations where the program needs to complete execution and exit automatically. `1` means "yes", `0` means "no". Default value: `1`, applicable version: 0.6.0 and above.
 --`pause_key`: The key that needs to be long-pressed to pause/resume task execution. It can be modified to control different tasks separately when you want to run multiple instances, and can also be changed in the save task window. Default value: `p`, applicable version: 0.6.0 and above.
-
+- `--docker_driver`: Specifies whether to execute using Docker, commonly used in Linux environments. If required, please provide the Docker container address, such as `http://localhost:4444/wd/hub`. The default value is empty, indicating that Docker is not used for execution.
