@@ -8,6 +8,10 @@ https://github.com/NaiboWang/EasySpider/issues?q=label%3Adocumentation+
 
 https://www.bilibili.com/video/BV1th411A7ey/
 
+### Docker运行示例
+
+https://github.com/NaiboWang/EasySpider/wiki/Docker%E8%BF%90%E8%A1%8C%E7%A4%BA%E4%BE%8B
+
 ### 设置页面向下滚动
 
 https://www.bilibili.com/video/BV1G14y1o7Qa/
