@@ -20,3 +20,13 @@ python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:44
 以上为local模式示例，在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`，`--read_type local`则需要从本地的`ExecuteStage/execution_instances`文件夹里读取`0.json`文件，否则`--read_type remote`的情况下会从`--server_address http://localhost:8074`的服务器中读取任务信息。
 
 提示`Cannot find file ../ElectronJS/chrome_win64/stealth.min.js`的情况下，就在`../ElectronJS`文件夹下手动建立一个`chrome_win64`文件夹，再把`ElectronJS`文件夹下的`stealth.min.js`文件复制到`chrome_win64`文件夹下即可，如果其他同类错误一样的操作。
+
+5. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序导致浏览器被占用导致无法继续执行任务（卡在Headless mode），请重启docker镜像重置浏览器：
+
+```bash
+sudo docker restart selenium-chrome
+```
+
+只有下图为0/1时才可继续执行任务：
+
+![image](https://github.com/NaiboWang/EasySpider/assets/30287768/ed791834-bf56-4802-b592-f817aa0699a7)
