@@ -5,13 +5,20 @@
 sudo docker run -d -p 4444:4444 --name selenium-chrome --shm-size="8g" selenium/standalone-chrome
 ```
 
-3. 切换的本项目源码的`ExecuteStage`文件夹，安装Python环境（Python版本为3.11）：
+3. （如果需要自己编译程序）切换的本项目源码的`ExecuteStage`文件夹，安装Python环境（Python版本为3.11）：
 
 ```bash
 pip3 install -r requirements.txt
 ```
 
 4. 运行代码
+4.1 如不需要自己编译程序，直接运行打包好的程序即可：
+
+```
+./EasySpider/resources/app/chrome_linux64/easyspider_executestage --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
+```
+
+4.2 如果需要自己修改源代码并运行程序，则执行下面的命令：
 
 ```bash
 python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
