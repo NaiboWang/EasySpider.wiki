@@ -5,20 +5,24 @@
 sudo docker run -d -p 4444:4444 --name selenium-chrome --shm-size="8g" selenium/standalone-chrome
 ```
 
-3. （如果需要自己编译程序）切换的本项目源码的`ExecuteStage`文件夹，安装Python环境（Python版本为3.11）：
+3. 运行任务
 
-```bash
-pip3 install -r requirements.txt
-```
-
-4. 运行代码
-4.1 如不需要自己编译程序，直接运行打包好的程序即可：
+A 如不需要自己编译程序，直接运行打包好的程序即可：
 
 ```
 ./EasySpider/resources/app/chrome_linux64/easyspider_executestage --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
 ```
 
-4.2 如果需要自己修改源代码并运行程序，则执行下面的命令：
+
+   B 如果需要自己修改源代码并运行程序，则执行下面的命令：
+
+切换的本项目源码的`ExecuteStage`文件夹，安装Python环境（Python版本需要为3.10或3.11）：
+
+```bash
+pip3 install -r requirements.txt
+```
+
+然后执行任务：
 
 ```bash
 python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
@@ -28,7 +32,7 @@ python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:44
 
 提示`Cannot find file ../ElectronJS/chrome_win64/stealth.min.js`的情况下，就在`../ElectronJS`文件夹下手动建立一个`chrome_win64`文件夹，再把`ElectronJS`文件夹下的`stealth.min.js`文件复制到`chrome_win64`文件夹下即可，如果其他同类错误一样的操作。
 
-5. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序导致浏览器被占用导致无法继续执行任务（卡在Headless mode），请重启docker镜像重置浏览器：
+4. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序导致浏览器被占用导致无法继续执行任务（卡在Headless mode），请重启docker镜像重置浏览器：
 
 ```bash
 sudo docker restart selenium-chrome
