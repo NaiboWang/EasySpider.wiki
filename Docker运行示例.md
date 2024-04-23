@@ -27,6 +27,6 @@ python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:44
 sudo docker restart selenium-chrome
 ```
 
-只有下图为0/1时才可继续执行任务：
+只有下图为0%时才可继续执行任务：
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/ed791834-bf56-4802-b592-f817aa0699a7)
