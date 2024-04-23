@@ -1,11 +1,13 @@
-1. 安装Docker
+## 简单示例
+
+1. 确保已安装Docker。
 2. 运行selenium chrome镜像：
 
 ```bash
 sudo docker run -d -p 4444:4444 --name selenium-chrome --shm-size="8g" selenium/standalone-chrome
 ```
 
-3. 运行任务
+3. 运行任务：
 
 A 如不需要自己编译程序，直接运行打包好的程序（需下载`_with_docker_support`版本）即可：
 
@@ -43,3 +45,28 @@ sudo docker restart selenium-chrome
 只有下图为0%时才可继续执行任务：
 
 ![image](https://github.com/NaiboWang/EasySpider/assets/30287768/ed791834-bf56-4802-b592-f817aa0699a7)
+
+### 扩展：同时运行多个任务
+
+以上示例是同时只运行一个浏览器docker实例的情况，如需要同时运行多个浏览器示例以便多个任务同时执行，可以使用下面的解决方案：
+
+1. 启动Selenium Hub，Selenium Hub作为中央节点，管理各个Selenium Node。使用下面的命令启动Hub：
+
+```bash
+docker run -d -p 4444:4444 --name selenium-hub selenium/hub
+```
+
+2. 启动Selenium Nodes
+
+接下来，连接Chrome节点到Hub。可以根据需要启动任意数量的节点，下面是启动两个浏览器实例的命令：
+
+```bash
+docker run -d --link selenium-hub:hub selenium/node-chrome
+docker run -d --link selenium-hub:hub selenium/node-chrome
+```
+
+如果你需要更多的节点，可以重复上面的命令。
+
+3. 其余命令执行方式不变，仍然在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`即可。
+
+4. 访问`http://localhost:4444`来查看浏览器占用情况。
