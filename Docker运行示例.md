@@ -53,20 +53,35 @@ sudo docker restart selenium-chrome
 1. 启动Selenium Hub，Selenium Hub作为中央节点，管理各个Selenium Node。使用下面的命令启动Hub：
 
 ```bash
-sudo docker run -d -p 4444:4444 --name selenium-hub selenium/hub
+sudo docker network create grid
+sudo docker run -d -p 4442-4444:4442-4444 --net grid --name selenium-hub selenium/hub
 ```
 
 2. 启动Selenium Nodes
 
-接下来，连接Chrome节点到Hub。可以根据需要启动任意数量的节点，下面是启动两个浏览器实例的命令：
+接下来，连接Chrome节点到Hub。可以根据需要启动任意数量的节点，下面是启动三个浏览器实例的命令：
 
 ```bash
-sudo docker run -d --link selenium-hub:hub --shm-size="8g" selenium/node-chrome
-sudo docker run -d --link selenium-hub:hub --shm-size="8g" selenium/node-chrome
+docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+    --shm-size="4g" \
+    -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
+    -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
+    selenium/node-chrome
+docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+    --shm-size="4g" \
+    -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
+    -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
+    selenium/node-chrome
+docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+    --shm-size="4g" \
+    -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
+    -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
+    selenium/node-chrome
 ```
 
 如果你需要更多的浏览器实例，可以重复上面的命令。
 
 3. 其余命令执行方式不变，仍然在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`即可。
 
-4. 访问`http://localhost:4444`来查看浏览器占用情况。
+4. 访问`http://localhost:4444`来查看浏览器占用情况，理论上应该有三个实例：
+
