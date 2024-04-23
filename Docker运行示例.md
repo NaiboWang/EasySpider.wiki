@@ -62,17 +62,17 @@ sudo docker run -d -p 4442-4444:4442-4444 --net grid --name selenium-hub seleniu
 接下来，连接Chrome节点到Hub。可以根据需要启动任意数量的节点，下面是启动三个浏览器实例的命令：
 
 ```bash
-docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+sudo docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
     --shm-size="4g" \
     -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
     -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
     selenium/node-chrome
-docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+sudo docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
     --shm-size="4g" \
     -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
     -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
     selenium/node-chrome
-docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
+sudo docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
     --shm-size="4g" \
     -e SE_EVENT_BUS_PUBLISH_PORT=4442 \
     -e SE_EVENT_BUS_SUBSCRIBE_PORT=4443 \
