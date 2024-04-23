@@ -53,7 +53,7 @@ sudo docker restart selenium-chrome
 1. 启动Selenium Hub，Selenium Hub作为中央节点，管理各个Selenium Node。使用下面的命令启动Hub：
 
 ```bash
-docker run -d -p 4444:4444 --name selenium-hub selenium/hub
+sudo docker run -d -p 4444:4444 --name selenium-hub selenium/hub
 ```
 
 2. 启动Selenium Nodes
@@ -61,11 +61,11 @@ docker run -d -p 4444:4444 --name selenium-hub selenium/hub
 接下来，连接Chrome节点到Hub。可以根据需要启动任意数量的节点，下面是启动两个浏览器实例的命令：
 
 ```bash
-docker run -d --link selenium-hub:hub selenium/node-chrome
-docker run -d --link selenium-hub:hub selenium/node-chrome
+sudo docker run -d --link selenium-hub:hub --shm-size="8g" selenium/node-chrome
+sudo docker run -d --link selenium-hub:hub --shm-size="8g" selenium/node-chrome
 ```
 
-如果你需要更多的节点，可以重复上面的命令。
+如果你需要更多的浏览器实例，可以重复上面的命令。
 
 3. 其余命令执行方式不变，仍然在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`即可。
 
