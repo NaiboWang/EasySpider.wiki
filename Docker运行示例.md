@@ -30,13 +30,13 @@ pip3 install -r requirements.txt
 python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --headless 1 --read_type local --config_file_name config.json --saved_file_name
 ```
 
-自行配置环境并运行程序的情况下，如提示`Cannot find file ../ElectronJS/chrome_win64/stealth.min.js`的情况下，就在`../ElectronJS`文件夹下手动建立一个`chrome_win64`文件夹，再把`ElectronJS`文件夹下的`stealth.min.js`文件复制到`chrome_win64`文件夹下即可，如果其他同类错误一样的操作。
+自行配置环境并运行程序的情况下，如提示`Cannot find file ../ElectronJS/chrome_win64/stealth.min.js`的情况下，就在`../ElectronJS`文件夹下手动建立一个`chrome_win64`文件夹，再把`ElectronJS`文件夹下的`stealth.min.js`文件复制到`chrome_win64`文件夹下即可，如果遇到其他同类错误则执行一样的操作。
 
 命令行参数说明在此文档中：https://github.com/NaiboWang/EasySpider/wiki/Argument-Instruction
 
 以上为local模式示例，在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`，`--read_type local`则需要从本地的`ExecuteStage/execution_instances`文件夹里读取`0.json`文件，否则`--read_type remote`的情况下会从`--server_address http://localhost:8074`的服务器中读取任务信息。
 
-**一定要等到任务全部执行完成并自行退出**，否则将会出现docker容器中的浏览器被占用而无法被其他任务使用的情况！！！如果碰到这种情况，请看下面的解决方案。
+**一定要等到任务执行完成并自行退出**，否则将会出现docker容器中的浏览器被占用而无法被其他任务使用的情况！！！如果碰到这种情况，请看下面的解决方案。
 
 4. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序导致浏览器被占用导致无法被其他任务使用（命令行输出卡在`Using remote driver`或`Headless mode`）时，请重启docker镜像重置浏览器：
 
