@@ -38,7 +38,7 @@ python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:44
 
 **一定要等到任务执行完成并自行退出**，否则将会出现docker容器中的浏览器被占用而无法被其他任务使用的情况！！！如果碰到这种情况，请看下面的解决方案。
 
-4. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序导致浏览器被占用导致无法被其他任务使用（命令行输出卡在`Using remote driver`或`Headless mode`）时，请重启docker镜像重置浏览器：
+4. 访问`http://localhost:4444`来查看浏览器占用情况，一个浏览器只能被一个任务使用，如果意外退出程序但浏览器仍正被占用，导致无法被其他任务使用（命令行输出卡在`Using remote driver`或`Headless mode`）时，请重启docker镜像重置浏览器：
 
 ```bash
 sudo docker restart selenium-chrome
