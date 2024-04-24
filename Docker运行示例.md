@@ -83,7 +83,7 @@ sudo docker run -d --net grid -e SE_EVENT_BUS_HOST=selenium-hub \
 
 如果你需要更多的浏览器实例，可以重复上面的命令。
 
-3. 其余命令执行方式不变，仍然在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`即可。
+3. 其余命令执行方式不变，仍然在`--docker_driver`后面写远程docker的网址，默认是`http://localhost:4444/wd/hub`。
 
 4. 访问`http://localhost:4444`来查看浏览器占用情况，理论上应该有三个实例并显示占用情况：
 
