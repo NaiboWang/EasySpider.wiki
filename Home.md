@@ -102,9 +102,9 @@ https://github.com/NaiboWang/EasySpider/wiki/%E5%BD%93%E5%89%8D%E5%BE%AA%E7%8E%A
 
 https://www.bilibili.com/video/BV1kF411R7VJ/
 
-### Cloudflare反爬处理（已失效）
+### 从源代码编译程序并设计运行和调试任务指南（基于Ubuntu24.04）
 
-https://www.bilibili.com/video/BV1Ph4y1E7R9/
+https://www.bilibili.com/video/BV1VE421P7yj/
 
 ### MySQL数据库写入教程
 
