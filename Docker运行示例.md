@@ -56,7 +56,7 @@ sudo docker restart selenium-chrome
 python3 easyspider_executestage.py --ids [0] --docker_driver http://localhost:4444/wd/hub --user_data 0 --server_address http://localhost:8074 --config_folder "./" --user_folder "/data/user_folder" --headless 1 --read_type local --config_file_name config.json --saved_file_name
 ```
 
-即docker容器内部的`/data/user_folder`为用户信息目录，参考：https://github.com/NaiboWang/EasySpider/issues/532。
+即docker容器内部的`/data/user_folder`为用户信息目录，参考：https://github.com/NaiboWang/EasySpider/issues/532
 
 ### 扩展：同时运行多个任务
 
