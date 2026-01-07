@@ -1,8 +1,11 @@
 ### 赞助商
 
-<a target="_blank" href="https://bestproxy.com/?keyword=48xywxar"><img src="https://github.com/NaiboWang/EasySpider/raw/master/media/best_proxy.png" width=850></img></a>
+<a target="_blank" href="https://dashboard.capsolver.com/passport/register?inviteCode=vjZG0olvd5L3"><img src="https://github.com/NaiboWang/EasySpider/raw/master/media/capsolver.png" width=850></img></a>
 
-[BestProxy](https://bestproxy.com/?keyword=48xywxar)全球独享专属资源池，优选海外195+国家/地区高质量住宅IP，本地ISP原生IP，不限量住宅代理、长效ISP代理、静态数据中心代理、网页爬虫API，城市级精准定位，支持HTTP(S)和SOCKS5协议，低检测风险，全方位代理服务解决方案，助力各种场景业务IP代理需求。$0.66/G起按需付费和长期套餐，适合不同预算需求，24/7多语言支持，联系客服免费试用500M。可与EasySpider工具配合使用，高效采集网络数据。
+[CapSolver](https://dashboard.capsolver.com/passport/register?inviteCode=vjZG0olvd5L3)是CAPTCHA solving领域的Top 3供应商，提供AI驱动的CAPTCHA solving服务，支持reCAPTCHA, Image CAPTCHA, Cloudflare, AWS WAF and more。专为大批量网页爬取、自动化工作流而生，赋能你的AI、BI项目，解码速度最快可<3s，成功率>99%,宕机时间为0，快速的客服支持，全网性价比最高，还可叠加EasySpider的6%专属折扣码：**ESN**。
+ 
+[CapSolver](https://dashboard.capsolver.com/passport/register?inviteCode=vjZG0olvd5L3) is one of the top 3 providers in the CAPTCHA-solving industry, offering AI-powered solutions that support reCAPTCHA, Image CAPTCHA, Cloudflare, AWS WAF, and more. Designed for high-volume web scraping and automated workflows, it boasts decoding speeds of < 3 seconds, a success rate > 99%, and 0 downtime, empowering your AI and BI projects. Backed by fast customer support, it offers the best value-for-money solution on the market.
+Get your extra 6% extra credit using EasySpider’s bonus code: **ESN**.
 
 ## 教程导航
 
